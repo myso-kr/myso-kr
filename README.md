@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-11-29 15:01 KST. 1) arks: perf(cli,server): optimize diff/commit/reflog and add ForgeStore cache (5분 전). 2) pmcp: chore: release pmcp 0.38.0 (3시간 전). 3) pmcp: feat(antigravity,pty,sessions): normalize Antigravity 1.5.18 hosting, wake-open, EditRequest, and opt-in foreign-claimant denial (3시간 전). 4) datalab-extension-mcp: release 1.18.7 (9시간 전). 5) datalab-extension-mcp: release 1.18.6 (14시간 전). 6) datalab-extension-mcp: release 1.18.5 (17시간 전). 7) pmcp: chore: release pmcp 0.37.7 (2일 전). 8) envs: chore(release): 0.6.0, set writes the new value into the source's file (2일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-11-29 21:01 KST. 1) arks: chore(release): prepare v1.1.0 release metadata and changelog (18분 전). 2) marketplace: chore(marketplace): remove datalab-tools plugin (absorbed into datalab-extension-mcp) (34분 전). 3) homebrew-tap: feat(formula): add arks 1.0.0 Homebrew formula (1시간 전). 4) homebrew-tap: Initial commit (1시간 전). 5) pmcp: chore: release pmcp 0.39.2 (1시간 전). 6) pmcp: fix(sessions): update wake test for deferred turn flags and match alias by worktree basename (1시간 전). 7) datalab-extension-mcp: release 1.18.8 (1시간 전). 8) pmcp: chore: release pmcp 0.39.1 (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-11-29 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-11-29 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: perf(cli,server): optimize diff/commit/reflog and add ForgeStore cache (5분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.38.0 (3시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(antigravity,pty,sessions): normalize Antigravity 1.5.18 hosting, wake-open, EditRequest, and opt-in foreign-claimant denial (3시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.7 (9시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.6 (14시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.5 (17시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.37.7 (2일 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): 0.6.0, set writes the new value into the source's file (2일 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: chore(release): prepare v1.1.0 release metadata and changelog (18분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: chore(marketplace): remove datalab-tools plugin (absorbed into datalab-extension-mcp) (34분 전)
+- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: feat(formula): add arks 1.0.0 Homebrew formula (1시간 전)
+- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: Initial commit (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.39.2 (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): update wake test for deferred turn flags and match alias by worktree basename (1시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.18.8 (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.39.1 (1시간 전)
 
 </details>
 
