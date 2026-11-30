@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-11-30 03:01 KST. 1) arks: perf(pack): add random-access idx v2 PackReader and OID prefix cache (26분 전). 2) pmcp: feat(tui,pty): M7-M9 canonical cockpit, git diff, themes, sysmon, and stall/name/activity fixes (1시간 전). 3) pmcp: chore: release pmcp 0.42.0 (1시간 전). 4) pmcp: chore: release pmcp 0.41.0 (2시간 전). 5) scoop-bucket: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (3시간 전). 6) homebrew-tap: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (3시간 전). 7) scoop-bucket: fix(ci): resolve Windows manifest paths for Scoop smoke and bump checkout (5시간 전). 8) datalab-extension-mcp: release 1.19.0 (5시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-11-30 09:01 KST. 1) arks: chore(release): prepare v1.3.0 release metadata and changelog (3시간 전). 2) pmcp: chore: release pmcp 0.42.1 (3시간 전). 3) pmcp: fix(hooks): require all PMCP_PTY_* vars for drift check and preserve live pty refs (3시간 전). 4) pmcp: fix(hooks,tui): refresh dead/drifted session registry on resume (#20) and default pmcp-tui to observe (#21) (4시간 전). 5) specfold: release: 0.12.0 (4시간 전). 6) specfold: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (6시간 전). 7) scoop-bucket: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (9시간 전). 8) homebrew-tap: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (9시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-11-30 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-11-30 09:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: perf(pack): add random-access idx v2 PackReader and OID prefix cache (26분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui,pty): M7-M9 canonical cockpit, git diff, themes, sysmon, and stall/name/activity fixes (1시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.42.0 (1시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.41.0 (2시간 전)
-- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (3시간 전)
-- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (3시간 전)
-- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: fix(ci): resolve Windows manifest paths for Scoop smoke and bump checkout (5시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-mcp">datalab-extension-mcp</a>: release 1.19.0 (5시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: chore(release): prepare v1.3.0 release metadata and changelog (3시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.42.1 (3시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(hooks): require all PMCP_PTY_* vars for drift check and preserve live pty refs (3시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(hooks,tui): refresh dead/drifted session registry on resume (#20) and default pmcp-tui to observe (#21) (4시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.12.0 (4시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (6시간 전)
+- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (9시간 전)
+- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: fix(sync): pass ephemeral GH_TOKEN to GitHub API to avoid rate limits (9시간 전)
 
 </details>
 
