@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-11-30 21:01 KST. 1) arks: fix(gov): use local git ancestry and rev-list in branch parity audit (10분 전). 2) arks: test(gov): add unit tests for multi-line control plane scripts (13분 전). 3) jekyll-theme-modootoday: chore(release): 1.8.0 (7시간 전). 4) jekyll-theme-modootoday: feat(agents): guard llms twin links, rewrite directory links, serialize chart tables, and add modootoday.llms (8시간 전). 5) pmcp: feat(pmcp-tui): overhaul TUI visual chrome, unified 0..N fleet traversal, and accessibility (M10) (8시간 전). 6) pmcp: chore: release pmcp 0.43.0 (8시간 전). 7) pmcp: chore: release pmcp 0.42.1 (15시간 전). 8) specfold: release: 0.12.0 (16시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-01 03:01 KST. 1) arks: docs(public-surface): restore landing container and align back-to-top (1시간 전). 2) jekyll-theme-modootoday: chore(release): 1.8.1 (1시간 전). 3) jekyll-theme-modootoday: docs(changelog): update unreleased entries (1시간 전). 4) pmcp: chore: release pmcp 0.43.1 (5시간 전). 5) pmcp: fix(pmcp-tui): soften target_busy UX, dismissible error toast, and timestamped dedup ticker (#25, #26) (6시간 전). 6) pmcp: chore: release pmcp 0.43.0 (14시간 전). 7) specfold: release: 0.12.0 (22시간 전). 8) specfold: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (1일 전).",
   "activity_items": [
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "fix(gov): use local git ancestry and rev-list in branch parity audit",
-      "when": "10분 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "test(gov): add unit tests for multi-line control plane scripts",
-      "when": "13분 전"
+      "msg": "docs(public-surface): restore landing container and align back-to-top",
+      "when": "1시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 1.8.0",
-      "when": "7시간 전"
+      "msg": "chore(release): 1.8.1",
+      "when": "1시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "feat(agents): guard llms twin links, rewrite directory links, serialize chart tables, and add modootoday.llms",
-      "when": "8시간 전"
+      "msg": "docs(changelog): update unreleased entries",
+      "when": "1시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(pmcp-tui): overhaul TUI visual chrome, unified 0..N fleet traversal, and accessibility (M10)",
-      "when": "8시간 전"
+      "msg": "chore: release pmcp 0.43.1",
+      "when": "5시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "fix(pmcp-tui): soften target_busy UX, dismissible error toast, and timestamped dedup ticker (#25, #26)",
+      "when": "6시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "chore: release pmcp 0.43.0",
-      "when": "8시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore: release pmcp 0.42.1",
-      "when": "15시간 전"
+      "when": "14시간 전"
     },
     {
       "repo": "specfold",
       "url": "https://github.com/modootoday/specfold",
       "msg": "release: 0.12.0",
-      "when": "16시간 전"
+      "when": "22시간 전"
+    },
+    {
+      "repo": "specfold",
+      "url": "https://github.com/modootoday/specfold",
+      "msg": "feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds",
+      "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-11-30 21:01 KST",
+  "activity_stamp": "2026-12-01 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
