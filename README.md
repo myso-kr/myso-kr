@@ -41,17 +41,17 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-01 03:01 KST. 1) arks: docs(public-surface): restore landing container and align back-to-top (1시간 전). 2) jekyll-theme-modootoday: chore(release): 1.8.1 (1시간 전). 3) jekyll-theme-modootoday: docs(changelog): update unreleased entries (1시간 전). 4) pmcp: chore: release pmcp 0.43.1 (5시간 전). 5) pmcp: fix(pmcp-tui): soften target_busy UX, dismissible error toast, and timestamped dedup ticker (#25, #26) (6시간 전). 6) pmcp: chore: release pmcp 0.43.0 (14시간 전). 7) specfold: release: 0.12.0 (22시간 전). 8) specfold: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-01 09:02 KST. 1) arks: docs(public-surface): restore landing container and align back-to-top (7시간 전). 2) jekyll-theme-modootoday: chore(release): 1.8.1 (7시간 전). 3) jekyll-theme-modootoday: docs(changelog): update unreleased entries (7시간 전). 4) pmcp: chore: release pmcp 0.43.1 (11시간 전). 5) pmcp: fix(pmcp-tui): soften target_busy UX, dismissible error toast, and timestamped dedup ticker (#25, #26) (12시간 전). 6) pmcp: chore: release pmcp 0.43.0 (20시간 전). 7) specfold: release: 0.12.0 (1일 전). 8) specfold: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-01 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-01 09:02 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(public-surface): restore landing container and align back-to-top (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.8.1 (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(changelog): update unreleased entries (1시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.43.1 (5시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(pmcp-tui): soften target_busy UX, dismissible error toast, and timestamped dedup ticker (#25, #26) (6시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.43.0 (14시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.12.0 (22시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(public-surface): restore landing container and align back-to-top (7시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.8.1 (7시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(changelog): update unreleased entries (7시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.43.1 (11시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(pmcp-tui): soften target_busy UX, dismissible error toast, and timestamped dedup ticker (#25, #26) (12시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.43.0 (20시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.12.0 (1일 전)
 - <a href="https://github.com/modootoday/specfold">specfold</a>: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (1일 전)
 
 </details>
