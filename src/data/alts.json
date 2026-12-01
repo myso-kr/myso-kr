@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-01 15:02 KST. 1) pmcp: chore: release pmcp 0.44.0 (7시간 전). 2) pmcp: style: format the two terminal crates, a docs page and relinked mod sources (7시간 전). 3) pmcp: feat(sessions): add read-only inbox --history, --sent, --thread and --limit views (12시간 전). 4) arks: docs(public-surface): restore landing container and align back-to-top (13시간 전). 5) jekyll-theme-modootoday: chore(release): 1.8.1 (13시간 전). 6) jekyll-theme-modootoday: docs(changelog): update unreleased entries (13시간 전). 7) specfold: release: 0.12.0 (1일 전). 8) specfold: feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-01 21:02 KST. 1) arks: fix(cli): gate symlink target binding under cfg(unix) for Windows (30분 전). 2) arks: feat(cli): wire streaming packs, sdir sparse-index, and scale perf (30분 전). 3) pmcp: chore: release pmcp 0.44.2 (3시간 전). 4) pmcp: fix(sessions): message ids from one process sort in the order sent (3시간 전). 5) pmcp: chore: release pmcp 0.44.1 (3시간 전). 6) specfold: feat(mv): a move to another owner carries its ratcheted counts (5시간 전). 7) jekyll-theme-modootoday: chore(release): 1.8.1 (19시간 전). 8) jekyll-theme-modootoday: docs(changelog): update unreleased entries (19시간 전).",
   "activity_items": [
     {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore: release pmcp 0.44.0",
-      "when": "7시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "style: format the two terminal crates, a docs page and relinked mod sources",
-      "when": "7시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(sessions): add read-only inbox --history, --sent, --thread and --limit views",
-      "when": "12시간 전"
+      "repo": "arks",
+      "url": "https://github.com/modootoday/arks",
+      "msg": "fix(cli): gate symlink target binding under cfg(unix) for Windows",
+      "when": "30분 전"
     },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "docs(public-surface): restore landing container and align back-to-top",
-      "when": "13시간 전"
+      "msg": "feat(cli): wire streaming packs, sdir sparse-index, and scale perf",
+      "when": "30분 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "chore: release pmcp 0.44.2",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "fix(sessions): message ids from one process sort in the order sent",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "chore: release pmcp 0.44.1",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "specfold",
+      "url": "https://github.com/modootoday/specfold",
+      "msg": "feat(mv): a move to another owner carries its ratcheted counts",
+      "when": "5시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "chore(release): 1.8.1",
-      "when": "13시간 전"
+      "when": "19시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "docs(changelog): update unreleased entries",
-      "when": "13시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "release: 0.12.0",
-      "when": "1일 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "feat(audit,check): honour review_by in stalled and allow [ratchet] audit_kinds",
-      "when": "1일 전"
+      "when": "19시간 전"
     }
   ],
-  "activity_stamp": "2026-12-01 15:02 KST",
+  "activity_stamp": "2026-12-01 21:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
