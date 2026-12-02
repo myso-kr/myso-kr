@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-02 21:02 KST. 1) arks: test(gov): cover P2 red-pr detection, preemption, and prompt context (38분 전). 2) arks: feat(gov): add P2 red-pr detection and self-healing to S-sec patrol (38분 전). 3) scoop-bucket: chore(arks): bump manifest to v1.3.6 (16시간 전). 4) homebrew-tap: chore(arks): bump formula to v1.3.6 (16시간 전). 5) specfold: release: 0.13.0 (23시간 전). 6) pmcp: chore: release pmcp 0.44.2 (1일 전). 7) pmcp: fix(sessions): message ids from one process sort in the order sent (1일 전). 8) pmcp: chore: release pmcp 0.44.1 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-03 03:02 KST. 1) datalab-extension-autopilot: feat(brand): adopt official DataLab Tools logo, --dt-* design tokens, and product name (22분 전). 2) datalab-extension-autopilot: docs(github): localize issue forms, add Discussions/Pages links, sync social meta (38분 전). 3) datalab-extension-autopilot: feat(pages): launch custom-domain marketing site via GitHub Pages (46분 전). 4) arks: fix(remote,hub): bridge arks forge auth with git-credential in-process (1시간 전). 5) arks: docs(spec): specify in-process forge git-credential bridge (v0.4.0) (1시간 전). 6) scoop-bucket: chore(arks): bump manifest to v1.3.6 (22시간 전). 7) homebrew-tap: chore(arks): bump formula to v1.3.6 (22시간 전). 8) specfold: release: 0.13.0 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-02 21:02 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-03 03:02 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: test(gov): cover P2 red-pr detection, preemption, and prompt context (38분 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: feat(gov): add P2 red-pr detection and self-healing to S-sec patrol (38분 전)
-- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: chore(arks): bump manifest to v1.3.6 (16시간 전)
-- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: chore(arks): bump formula to v1.3.6 (16시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.13.0 (23시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.2 (1일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): message ids from one process sort in the order sent (1일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.1 (1일 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: feat(brand): adopt official DataLab Tools logo, --dt-* design tokens, and product name (22분 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs(github): localize issue forms, add Discussions/Pages links, sync social meta (38분 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: feat(pages): launch custom-domain marketing site via GitHub Pages (46분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(remote,hub): bridge arks forge auth with git-credential in-process (1시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): specify in-process forge git-credential bridge (v0.4.0) (1시간 전)
+- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: chore(arks): bump manifest to v1.3.6 (22시간 전)
+- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: chore(arks): bump formula to v1.3.6 (22시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.13.0 (1일 전)
 
 </details>
 
