@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-02 09:02 KST. 1) arks: perf(cli): optimize grep BMH+work-steal, diff --stat, and log pack open (2시간 전). 2) scoop-bucket: chore(arks): bump manifest to v1.3.6 (4시간 전). 3) homebrew-tap: chore(arks): bump formula to v1.3.6 (4시간 전). 4) specfold: release: 0.13.0 (11시간 전). 5) pmcp: chore: release pmcp 0.44.2 (15시간 전). 6) pmcp: fix(sessions): message ids from one process sort in the order sent (15시간 전). 7) pmcp: chore: release pmcp 0.44.1 (15시간 전). 8) specfold: feat(mv): a move to another owner carries its ratcheted counts (17시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-02 15:02 KST. 1) arks: perf(cli): optimize grep BMH+work-steal, diff --stat, and log pack open (8시간 전). 2) scoop-bucket: chore(arks): bump manifest to v1.3.6 (10시간 전). 3) homebrew-tap: chore(arks): bump formula to v1.3.6 (10시간 전). 4) specfold: release: 0.13.0 (17시간 전). 5) pmcp: chore: release pmcp 0.44.2 (21시간 전). 6) pmcp: fix(sessions): message ids from one process sort in the order sent (21시간 전). 7) pmcp: chore: release pmcp 0.44.1 (21시간 전). 8) specfold: feat(mv): a move to another owner carries its ratcheted counts (23시간 전).",
   "activity_items": [
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
       "msg": "perf(cli): optimize grep BMH+work-steal, diff --stat, and log pack open",
-      "when": "2시간 전"
+      "when": "8시간 전"
     },
     {
       "repo": "scoop-bucket",
       "url": "https://github.com/modootoday/scoop-bucket",
       "msg": "chore(arks): bump manifest to v1.3.6",
-      "when": "4시간 전"
+      "when": "10시간 전"
     },
     {
       "repo": "homebrew-tap",
       "url": "https://github.com/modootoday/homebrew-tap",
       "msg": "chore(arks): bump formula to v1.3.6",
-      "when": "4시간 전"
+      "when": "10시간 전"
     },
     {
       "repo": "specfold",
       "url": "https://github.com/modootoday/specfold",
       "msg": "release: 0.13.0",
-      "when": "11시간 전"
+      "when": "17시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "chore: release pmcp 0.44.2",
-      "when": "15시간 전"
+      "when": "21시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "fix(sessions): message ids from one process sort in the order sent",
-      "when": "15시간 전"
+      "when": "21시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "chore: release pmcp 0.44.1",
-      "when": "15시간 전"
+      "when": "21시간 전"
     },
     {
       "repo": "specfold",
       "url": "https://github.com/modootoday/specfold",
       "msg": "feat(mv): a move to another owner carries its ratcheted counts",
-      "when": "17시간 전"
+      "when": "23시간 전"
     }
   ],
-  "activity_stamp": "2026-12-02 09:02 KST",
+  "activity_stamp": "2026-12-02 15:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
