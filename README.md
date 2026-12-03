@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-03 15:02 KST. 1) arks: feat(gitk): wire gitk dispatch and add CLI integration tests (21분 전). 2) datalab-extension-autopilot: fix(guard): block Whale tab_debug/cookie/pumasi bypasses and verify 2-cycle E2E routine (33분 전). 3) datalab-extension-autopilot: fix(runtime): fix relative MCP entrypoint, Whale read-only guard, and helper profile probe (50분 전). 4) datalab-extension-autopilot: docs(social): regenerate v0.2.0 OG, X, and carousel visual assets (1시간 전). 5) scoop-bucket: chore(arks): bump manifest to v1.3.6 (1일 전). 6) homebrew-tap: chore(arks): bump formula to v1.3.6 (1일 전). 7) specfold: release: 0.13.0 (1일 전). 8) pmcp: chore: release pmcp 0.44.2 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-03 21:01 KST. 1) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (36분 전). 2) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (36분 전). 3) arks: fix(release): support dual-line v1/v2 sync and prerelease guards on main (41분 전). 4) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (2시간 전). 5) datalab-extension-autopilot: ci(governance): enforce PR-managed main protection and unattended auto-merge (#1) (2시간 전). 6) datalab-extension-autopilot: ci(governance): add portable SHA-pinned GitHub Actions CI policy and gate (3시간 전). 7) specfold: release: 0.13.0 (1일 전). 8) specfold: feat(mv): a move to another owner carries its ratcheted counts (2일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-03 15:02 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-03 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: feat(gitk): wire gitk dispatch and add CLI integration tests (21분 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: fix(guard): block Whale tab_debug/cookie/pumasi bypasses and verify 2-cycle E2E routine (33분 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: fix(runtime): fix relative MCP entrypoint, Whale read-only guard, and helper profile probe (50분 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs(social): regenerate v0.2.0 OG, X, and carousel visual assets (1시간 전)
-- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: chore(arks): bump manifest to v1.3.6 (1일 전)
-- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: chore(arks): bump formula to v1.3.6 (1일 전)
+- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (36분 전)
+- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (36분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(release): support dual-line v1/v2 sync and prerelease guards on main (41분 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (2시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): enforce PR-managed main protection and unattended auto-merge (#1) (2시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): add portable SHA-pinned GitHub Actions CI policy and gate (3시간 전)
 - <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.13.0 (1일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.2 (1일 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(mv): a move to another owner carries its ratcheted counts (2일 전)
 
 </details>
 
