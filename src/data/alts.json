@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-03 21:01 KST. 1) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (36분 전). 2) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (36분 전). 3) arks: fix(release): support dual-line v1/v2 sync and prerelease guards on main (41분 전). 4) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (2시간 전). 5) datalab-extension-autopilot: ci(governance): enforce PR-managed main protection and unattended auto-merge (#1) (2시간 전). 6) datalab-extension-autopilot: ci(governance): add portable SHA-pinned GitHub Actions CI policy and gate (3시간 전). 7) specfold: release: 0.13.0 (1일 전). 8) specfold: feat(mv): a move to another owner carries its ratcheted counts (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 03:02 KST. 1) kinekino: docs(sot): update project-status to 2026-12-03 main 89c9709 (36분 전). 2) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (3시간 전). 3) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (3시간 전). 4) arks: docs(release): sync v1.3.13 changelog ledger to main (3시간 전). 5) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (6시간 전). 6) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (6시간 전). 7) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (8시간 전). 8) jekyll-theme-modootoday: chore(release): 1.8.1 (3일 전).",
   "activity_items": [
+    {
+      "repo": "kinekino",
+      "url": "https://github.com/modootoday/kinekino",
+      "msg": "docs(sot): update project-status to 2026-12-03 main 89c9709",
+      "when": "36분 전"
+    },
+    {
+      "repo": "datalab-extension-autopilot",
+      "url": "https://github.com/modootoday/datalab-extension-autopilot",
+      "msg": "ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4)",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "datalab-extension-autopilot",
+      "url": "https://github.com/modootoday/datalab-extension-autopilot",
+      "msg": "ci(pr): delete merged head branches after unattended auto-merge (#3)",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "arks",
+      "url": "https://github.com/modootoday/arks",
+      "msg": "docs(release): sync v1.3.13 changelog ledger to main",
+      "when": "3시간 전"
+    },
     {
       "repo": "scoop-bucket",
       "url": "https://github.com/modootoday/scoop-bucket",
       "msg": "feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync",
-      "when": "36분 전"
+      "when": "6시간 전"
     },
     {
       "repo": "homebrew-tap",
       "url": "https://github.com/modootoday/homebrew-tap",
       "msg": "feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync",
-      "when": "36분 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "fix(release): support dual-line v1/v2 sync and prerelease guards on main",
-      "when": "41분 전"
+      "when": "6시간 전"
     },
     {
       "repo": "datalab-extension-autopilot",
       "url": "https://github.com/modootoday/datalab-extension-autopilot",
       "msg": "docs(governance): codify PR-only main policy and release flow across canonical specs (#2)",
-      "when": "2시간 전"
+      "when": "8시간 전"
     },
     {
-      "repo": "datalab-extension-autopilot",
-      "url": "https://github.com/modootoday/datalab-extension-autopilot",
-      "msg": "ci(governance): enforce PR-managed main protection and unattended auto-merge (#1)",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "datalab-extension-autopilot",
-      "url": "https://github.com/modootoday/datalab-extension-autopilot",
-      "msg": "ci(governance): add portable SHA-pinned GitHub Actions CI policy and gate",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "release: 0.13.0",
-      "when": "1일 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "feat(mv): a move to another owner carries its ratcheted counts",
-      "when": "2일 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(release): 1.8.1",
+      "when": "3일 전"
     }
   ],
-  "activity_stamp": "2026-12-03 21:01 KST",
+  "activity_stamp": "2026-12-04 03:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
