@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 21:01 KST. 1) kinekino: feat(settings-ui): modernize layout, checkboxes, validation, and focus (2시간 전). 2) arks: fix(verify): prefer global cargo dev arks binary over npm wrapper (4시간 전). 3) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (21시간 전). 4) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (21시간 전). 5) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (1일 전). 6) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (1일 전). 7) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (1일 전). 8) jekyll-theme-modootoday: chore(release): 1.8.1 (3일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-05 03:01 KST. 1) kinekino: fix(player): collapse dot segments in segment_subject path check (1시간 전). 2) kinekino: fix(player): reject forward-slash UNC paths and normalize path checks (2시간 전). 3) arks: fix(verify): support ledger status transitions and close hub help gap (3시간 전). 4) pmcp: chore: release pmcp 0.44.3 (9시간 전). 5) pmcp: fix(sessions): mail follows the desk from a submodule; read mail stays findable (10시간 전). 6) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전). 7) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전). 8) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-04 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-05 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: feat(settings-ui): modernize layout, checkboxes, validation, and focus (2시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: fix(verify): prefer global cargo dev arks binary over npm wrapper (4시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (21시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(pr): delete merged head branches after unattended auto-merge (#3) (21시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player): collapse dot segments in segment_subject path check (1시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player): reject forward-slash UNC paths and normalize path checks (2시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(verify): support ledger status transitions and close hub help gap (3시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.3 (9시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): mail follows the desk from a submodule; read mail stays findable (10시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전)
 - <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (1일 전)
-- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (1일 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.8.1 (3일 전)
 
 </details>
 
