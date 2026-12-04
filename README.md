@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 03:02 KST. 1) kinekino: docs(sot): update project-status to 2026-12-03 main 89c9709 (36분 전). 2) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (3시간 전). 3) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (3시간 전). 4) arks: docs(release): sync v1.3.13 changelog ledger to main (3시간 전). 5) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (6시간 전). 6) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (6시간 전). 7) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (8시간 전). 8) jekyll-theme-modootoday: chore(release): 1.8.1 (3일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 09:02 KST. 1) kinekino: docs(sot): record Windows verification and adapters (#90-#94) (3시간 전). 2) arks: docs(agent): sync v2.0 Kinetic built-in skills, plugin, and docs to main (5시간 전). 3) arks: docs(spec): align built-in Agent Skills SoT with v2.0 Kinetic suite (5시간 전). 4) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (9시간 전). 5) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (9시간 전). 6) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (12시간 전). 7) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (12시간 전). 8) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (14시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-04 03:02 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-04 09:02 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: docs(sot): update project-status to 2026-12-03 main 89c9709 (36분 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (3시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(pr): delete merged head branches after unattended auto-merge (#3) (3시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(release): sync v1.3.13 changelog ledger to main (3시간 전)
-- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (6시간 전)
-- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (6시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (8시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.8.1 (3일 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: docs(sot): record Windows verification and adapters (#90-#94) (3시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(agent): sync v2.0 Kinetic built-in skills, plugin, and docs to main (5시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): align built-in Agent Skills SoT with v2.0 Kinetic suite (5시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (9시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(pr): delete merged head branches after unattended auto-merge (#3) (9시간 전)
+- <a href="https://github.com/modootoday/scoop-bucket">scoop-bucket</a>: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (12시간 전)
+- <a href="https://github.com/modootoday/homebrew-tap">homebrew-tap</a>: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (12시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (14시간 전)
 
 </details>
 
