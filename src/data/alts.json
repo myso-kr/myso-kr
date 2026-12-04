@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 09:02 KST. 1) kinekino: docs(sot): record Windows verification and adapters (#90-#94) (3시간 전). 2) arks: docs(agent): sync v2.0 Kinetic built-in skills, plugin, and docs to main (5시간 전). 3) arks: docs(spec): align built-in Agent Skills SoT with v2.0 Kinetic suite (5시간 전). 4) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (9시간 전). 5) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (9시간 전). 6) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (12시간 전). 7) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (12시간 전). 8) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (14시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-04 15:01 KST. 1) kinekino: fix(ui): fix start hint wrap, subtitle menu icon, and settings logo (31분 전). 2) arks: fix(plumbing): make fast-import byte-exact with nested trees and refs (1시간 전). 3) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (15시간 전). 4) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (15시간 전). 5) scoop-bucket: feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync (18시간 전). 6) homebrew-tap: feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync (18시간 전). 7) datalab-extension-autopilot: docs(governance): codify PR-only main policy and release flow across canonical specs (#2) (20시간 전). 8) jekyll-theme-modootoday: chore(release): 1.8.1 (3일 전).",
   "activity_items": [
     {
       "repo": "kinekino",
       "url": "https://github.com/modootoday/kinekino",
-      "msg": "docs(sot): record Windows verification and adapters (#90-#94)",
-      "when": "3시간 전"
+      "msg": "fix(ui): fix start hint wrap, subtitle menu icon, and settings logo",
+      "when": "31분 전"
     },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "docs(agent): sync v2.0 Kinetic built-in skills, plugin, and docs to main",
-      "when": "5시간 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "docs(spec): align built-in Agent Skills SoT with v2.0 Kinetic suite",
-      "when": "5시간 전"
+      "msg": "fix(plumbing): make fast-import byte-exact with nested trees and refs",
+      "when": "1시간 전"
     },
     {
       "repo": "datalab-extension-autopilot",
       "url": "https://github.com/modootoday/datalab-extension-autopilot",
       "msg": "ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4)",
-      "when": "9시간 전"
+      "when": "15시간 전"
     },
     {
       "repo": "datalab-extension-autopilot",
       "url": "https://github.com/modootoday/datalab-extension-autopilot",
       "msg": "ci(pr): delete merged head branches after unattended auto-merge (#3)",
-      "when": "9시간 전"
+      "when": "15시간 전"
     },
     {
       "repo": "scoop-bucket",
       "url": "https://github.com/modootoday/scoop-bucket",
       "msg": "feat(bucket): add arks1 1.x GA LTS coexistence manifest and dual-line sync",
-      "when": "12시간 전"
+      "when": "18시간 전"
     },
     {
       "repo": "homebrew-tap",
       "url": "https://github.com/modootoday/homebrew-tap",
       "msg": "feat(formula): add arks@1 1.x GA LTS coexistence formula and dual-line sync",
-      "when": "12시간 전"
+      "when": "18시간 전"
     },
     {
       "repo": "datalab-extension-autopilot",
       "url": "https://github.com/modootoday/datalab-extension-autopilot",
       "msg": "docs(governance): codify PR-only main policy and release flow across canonical specs (#2)",
-      "when": "14시간 전"
+      "when": "20시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(release): 1.8.1",
+      "when": "3일 전"
     }
   ],
-  "activity_stamp": "2026-12-04 09:02 KST",
+  "activity_stamp": "2026-12-04 15:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
