@@ -41,16 +41,16 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-05 15:01 KST. 1) envs: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (30분 전). 2) kinekino: fix(player-ui): sync correction revision, loss banner, revert save (2시간 전). 3) kinekino: feat(player-ui): add skip, speech, ocr, correction, and convert views (3시간 전). 4) arks: docs(release): sync v2.0.2 changelog ledger to main (7시간 전). 5) pmcp: chore: release pmcp 0.44.3 (21시간 전). 6) pmcp: fix(sessions): mail follows the desk from a submodule; read mail stays findable (22시간 전). 7) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전). 8) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-05 21:01 KST. 1) kinekino: fix(player,player-ui): prevent notice overlap and refine i32 overflow (1시간 전). 2) kinekino: fix(player,player-ui): harden studio subject, asset2d, projection UX (2시간 전). 3) envs: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (6시간 전). 4) arks: docs(release): sync v2.0.2 changelog ledger to main (13시간 전). 5) pmcp: chore: release pmcp 0.44.3 (1일 전). 6) pmcp: fix(sessions): mail follows the desk from a submodule; read mail stays findable (1일 전). 7) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전). 8) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-05 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-05 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (30분 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player-ui): sync correction revision, loss banner, revert save (2시간 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: feat(player-ui): add skip, speech, ocr, correction, and convert views (3시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(release): sync v2.0.2 changelog ledger to main (7시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.3 (21시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): mail follows the desk from a submodule; read mail stays findable (22시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player,player-ui): prevent notice overlap and refine i32 overflow (1시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player,player-ui): harden studio subject, asset2d, projection UX (2시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (6시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(release): sync v2.0.2 changelog ledger to main (13시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.3 (1일 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(sessions): mail follows the desk from a submodule; read mail stays findable (1일 전)
 - <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전)
 - <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전)
 

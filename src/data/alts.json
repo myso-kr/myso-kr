@@ -1,41 +1,41 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-05 15:01 KST. 1) envs: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (30분 전). 2) kinekino: fix(player-ui): sync correction revision, loss banner, revert save (2시간 전). 3) kinekino: feat(player-ui): add skip, speech, ocr, correction, and convert views (3시간 전). 4) arks: docs(release): sync v2.0.2 changelog ledger to main (7시간 전). 5) pmcp: chore: release pmcp 0.44.3 (21시간 전). 6) pmcp: fix(sessions): mail follows the desk from a submodule; read mail stays findable (22시간 전). 7) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전). 8) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-05 21:01 KST. 1) kinekino: fix(player,player-ui): prevent notice overlap and refine i32 overflow (1시간 전). 2) kinekino: fix(player,player-ui): harden studio subject, asset2d, projection UX (2시간 전). 3) envs: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (6시간 전). 4) arks: docs(release): sync v2.0.2 changelog ledger to main (13시간 전). 5) pmcp: chore: release pmcp 0.44.3 (1일 전). 6) pmcp: fix(sessions): mail follows the desk from a submodule; read mail stays findable (1일 전). 7) datalab-extension-autopilot: ci(governance): add workflow_run branch cleanup and daily stale branch sweep (#4) (1일 전). 8) datalab-extension-autopilot: ci(pr): delete merged head branches after unattended auto-merge (#3) (1일 전).",
   "activity_items": [
+    {
+      "repo": "kinekino",
+      "url": "https://github.com/modootoday/kinekino",
+      "msg": "fix(player,player-ui): prevent notice overlap and refine i32 overflow",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "kinekino",
+      "url": "https://github.com/modootoday/kinekino",
+      "msg": "fix(player,player-ui): harden studio subject, asset2d, projection UX",
+      "when": "2시간 전"
+    },
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
       "msg": "docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md",
-      "when": "30분 전"
-    },
-    {
-      "repo": "kinekino",
-      "url": "https://github.com/modootoday/kinekino",
-      "msg": "fix(player-ui): sync correction revision, loss banner, revert save",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "kinekino",
-      "url": "https://github.com/modootoday/kinekino",
-      "msg": "feat(player-ui): add skip, speech, ocr, correction, and convert views",
-      "when": "3시간 전"
+      "when": "6시간 전"
     },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
       "msg": "docs(release): sync v2.0.2 changelog ledger to main",
-      "when": "7시간 전"
+      "when": "13시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "chore: release pmcp 0.44.3",
-      "when": "21시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "fix(sessions): mail follows the desk from a submodule; read mail stays findable",
-      "when": "22시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "datalab-extension-autopilot",
@@ -50,7 +50,7 @@
       "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-05 15:01 KST",
+  "activity_stamp": "2026-12-05 21:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
