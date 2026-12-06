@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-06 03:01 KST. 1) pmcp: feat(sessions)!: direct mail wakes an idle recipient by default, and the sender sees what happened (1시간 전). 2) specfold: docs(agents): CLAUDE.md links to the root AGENTS.md (5시간 전). 3) devtools: docs(agents): root AGENTS.md, CLAUDE.md links to it (5시간 전). 4) kinekino: fix(player,player-ui): prevent notice overlap and refine i32 overflow (7시간 전). 5) kinekino: fix(player,player-ui): harden studio subject, asset2d, projection UX (8시간 전). 6) envs: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (12시간 전). 7) arks: docs(release): sync v2.0.2 changelog ledger to main (19시간 전). 8) pmcp: chore: release pmcp 0.44.3 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-06 09:01 KST. 1) specfold: feat(budgets): a gitlink nested in another is its own repository for B1 (4시간 전). 2) pmcp: chore: release pmcp 0.45.0 (5시간 전). 3) pmcp: style(tests): format the busy and held wake test (5시간 전). 4) pmcp: chore(scripts): drop the redis verify GEMINI.md link (6시간 전). 5) specfold: docs(agents): CLAUDE.md links to the root AGENTS.md (11시간 전). 6) devtools: docs(agents): root AGENTS.md, CLAUDE.md links to it (11시간 전). 7) kinekino: fix(player,player-ui): prevent notice overlap and refine i32 overflow (13시간 전). 8) kinekino: fix(player,player-ui): harden studio subject, asset2d, projection UX (14시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-06 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-06 09:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions)!: direct mail wakes an idle recipient by default, and the sender sees what happened (1시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: docs(agents): CLAUDE.md links to the root AGENTS.md (5시간 전)
-- <a href="https://github.com/modootoday/devtools">devtools</a>: docs(agents): root AGENTS.md, CLAUDE.md links to it (5시간 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player,player-ui): prevent notice overlap and refine i32 overflow (7시간 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player,player-ui): harden studio subject, asset2d, projection UX (8시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: docs: short rules in AGENTS.md, reasons and cases in CONTRIBUTING.md (12시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(release): sync v2.0.2 changelog ledger to main (19시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.44.3 (1일 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(budgets): a gitlink nested in another is its own repository for B1 (4시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.45.0 (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: style(tests): format the busy and held wake test (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore(scripts): drop the redis verify GEMINI.md link (6시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: docs(agents): CLAUDE.md links to the root AGENTS.md (11시간 전)
+- <a href="https://github.com/modootoday/devtools">devtools</a>: docs(agents): root AGENTS.md, CLAUDE.md links to it (11시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player,player-ui): prevent notice overlap and refine i32 overflow (13시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: fix(player,player-ui): harden studio subject, asset2d, projection UX (14시간 전)
 
 </details>
 
