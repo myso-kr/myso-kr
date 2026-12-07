@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-07 15:01 KST. 1) humanymous: feat(browser): add passive humanymous Research Inspector (7시간 전). 2) meari: feat(window): add BeginDrag action and preparation with_decorations (11시간 전). 3) pmcp: chore: release pmcp 0.47.0 (20시간 전). 4) pmcp: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (21시간 전). 5) pmcp: chore: release pmcp 0.46.0 (22시간 전). 6) specfold: release: 0.15.0 (1일 전). 7) specfold: feat(budgets): own_submodules lets a budget judge the repository's own submodules (1일 전). 8) specfold: release: 0.14.0 (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-07 21:01 KST. 1) kinekino: fix(inference-local): probe all registered packs and keep built caps (1시간 전). 2) kinekino: fix(inference-local): harden scratch, png, wav, and mixed pack contracts (1시간 전). 3) arks: fix(hub): add leaf --help for pr merge and repo create/edit (2시간 전). 4) humanymous: feat(browser): add passive humanymous Research Inspector (13시간 전). 5) meari: feat(window): add BeginDrag action and preparation with_decorations (17시간 전). 6) pmcp: chore: release pmcp 0.47.0 (1일 전). 7) pmcp: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (1일 전). 8) pmcp: chore: release pmcp 0.46.0 (1일 전).",
   "activity_items": [
+    {
+      "repo": "kinekino",
+      "url": "https://github.com/modootoday/kinekino",
+      "msg": "fix(inference-local): probe all registered packs and keep built caps",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "kinekino",
+      "url": "https://github.com/modootoday/kinekino",
+      "msg": "fix(inference-local): harden scratch, png, wav, and mixed pack contracts",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "arks",
+      "url": "https://github.com/modootoday/arks",
+      "msg": "fix(hub): add leaf --help for pr merge and repo create/edit",
+      "when": "2시간 전"
+    },
     {
       "repo": "humanymous",
       "url": "https://github.com/modootoday/humanymous",
       "msg": "feat(browser): add passive humanymous Research Inspector",
-      "when": "7시간 전"
+      "when": "13시간 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "feat(window): add BeginDrag action and preparation with_decorations",
-      "when": "11시간 전"
+      "when": "17시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "chore: release pmcp 0.47.0",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices",
-      "when": "21시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "chore: release pmcp 0.46.0",
-      "when": "22시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "release: 0.15.0",
-      "when": "1일 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "feat(budgets): own_submodules lets a budget judge the repository's own submodules",
-      "when": "1일 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "release: 0.14.0",
       "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-07 15:01 KST",
+  "activity_stamp": "2026-12-07 21:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
