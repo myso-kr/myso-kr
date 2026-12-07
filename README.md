@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-07 03:01 KST. 1) meari: fix(meari-native): fix UIA tree, resize throttle, clipboard and IME (27분 전). 2) humanymous: docs(spec): promote browser QA levels and UI/UX verification SoT (1시간 전). 3) pmcp: chore: release pmcp 0.47.0 (8시간 전). 4) pmcp: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (9시간 전). 5) pmcp: chore: release pmcp 0.46.0 (10시간 전). 6) specfold: release: 0.15.0 (12시간 전). 7) specfold: feat(budgets): own_submodules lets a budget judge the repository's own submodules (12시간 전). 8) specfold: release: 0.14.0 (20시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-07 09:01 KST. 1) humanymous: feat(browser): add passive humanymous Research Inspector (1시간 전). 2) meari: feat(window): add BeginDrag action and preparation with_decorations (5시간 전). 3) pmcp: chore: release pmcp 0.47.0 (14시간 전). 4) pmcp: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (15시간 전). 5) pmcp: chore: release pmcp 0.46.0 (16시간 전). 6) specfold: release: 0.15.0 (18시간 전). 7) specfold: feat(budgets): own_submodules lets a budget judge the repository's own submodules (18시간 전). 8) specfold: release: 0.14.0 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-07 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-07 09:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/meari">meari</a>: fix(meari-native): fix UIA tree, resize throttle, clipboard and IME (27분 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: docs(spec): promote browser QA levels and UI/UX verification SoT (1시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.47.0 (8시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (9시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.46.0 (10시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.15.0 (12시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(budgets): own_submodules lets a budget judge the repository's own submodules (12시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.14.0 (20시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(browser): add passive humanymous Research Inspector (1시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(window): add BeginDrag action and preparation with_decorations (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.47.0 (14시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(sessions): escalate_to takes an alias, so a main-session orchestrator gets the notices (15시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.46.0 (16시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.15.0 (18시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(budgets): own_submodules lets a budget judge the repository's own submodules (18시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.14.0 (1일 전)
 
 </details>
 
