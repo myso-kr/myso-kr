@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-08 09:01 KST. 1) arks: docs(research): survey kinetic virtual lanes and workspace unification (29분 전). 2) kinekino: feat(vad,platform): abstract runtime modules port for posix (1시간 전). 3) kinekino: build(deps): wire kinekino-vad-executor dev-deps in kinekino-app (2시간 전). 4) .github: ci(scan): skip the bun cache on a self-hosted runner (9시간 전). 5) .github: ci(scan): run on the org self-hosted runner for private callers (10시간 전). 6) humanymous: feat(browser): add passive humanymous Research Inspector (1일 전). 7) meari: feat(window): add BeginDrag action and preparation with_decorations (1일 전). 8) pmcp: chore: release pmcp 0.47.0 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-08 15:01 KST. 1) kinekino: refactor(core): contextualize kinekino-core bounded contexts (1시간 전). 2) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2시간 전). 3) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (4시간 전). 4) arks: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (5시간 전). 5) arks: docs(spec): sync kinetic virtual lanes spec and rollout plan (5시간 전). 6) .github: ci(scan): skip the bun cache on a self-hosted runner (15시간 전). 7) .github: ci(scan): run on the org self-hosted runner for private callers (16시간 전). 8) humanymous: feat(browser): add passive humanymous Research Inspector (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-08 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-08 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(research): survey kinetic virtual lanes and workspace unification (29분 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: feat(vad,platform): abstract runtime modules port for posix (1시간 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: build(deps): wire kinekino-vad-executor dev-deps in kinekino-app (2시간 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (9시간 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): run on the org self-hosted runner for private callers (10시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: refactor(core): contextualize kinekino-core bounded contexts (1시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (4시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (5시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): sync kinetic virtual lanes spec and rollout plan (5시간 전)
+- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (15시간 전)
+- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): run on the org self-hosted runner for private callers (16시간 전)
 - <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(browser): add passive humanymous Research Inspector (1일 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(window): add BeginDrag action and preparation with_decorations (1일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.47.0 (1일 전)
 
 </details>
 
