@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-08 15:01 KST. 1) kinekino: refactor(core): contextualize kinekino-core bounded contexts (1시간 전). 2) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2시간 전). 3) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (4시간 전). 4) arks: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (5시간 전). 5) arks: docs(spec): sync kinetic virtual lanes spec and rollout plan (5시간 전). 6) .github: ci(scan): skip the bun cache on a self-hosted runner (15시간 전). 7) .github: ci(scan): run on the org self-hosted runner for private callers (16시간 전). 8) humanymous: feat(browser): add passive humanymous Research Inspector (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-08 21:01 KST. 1) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (11분 전). 2) humanymous: feat(node): qualify linux-x64-gnu addon via separated pilot harness (2시간 전). 3) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (5시간 전). 4) kinekino: docs(spec): close M5 phase 5 Win11 QA evidence and status (5시간 전). 5) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (8시간 전). 6) arks: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (11시간 전). 7) arks: docs(spec): sync kinetic virtual lanes spec and rollout plan (11시간 전). 8) .github: ci(scan): skip the bun cache on a self-hosted runner (21시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-08 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-08 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: refactor(core): contextualize kinekino-core bounded contexts (1시간 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2시간 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (4시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (5시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): sync kinetic virtual lanes spec and rollout plan (5시간 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (15시간 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): run on the org self-hosted runner for private callers (16시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(browser): add passive humanymous Research Inspector (1일 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (11분 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(node): qualify linux-x64-gnu addon via separated pilot harness (2시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (5시간 전)
+- <a href="https://github.com/modootoday/kinekino">kinekino</a>: docs(spec): close M5 phase 5 Win11 QA evidence and status (5시간 전)
+- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (8시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (11시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): sync kinetic virtual lanes spec and rollout plan (11시간 전)
+- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (21시간 전)
 
 </details>
 

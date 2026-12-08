@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-08 15:01 KST. 1) kinekino: refactor(core): contextualize kinekino-core bounded contexts (1시간 전). 2) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2시간 전). 3) meari: feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5) (4시간 전). 4) arks: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (5시간 전). 5) arks: docs(spec): sync kinetic virtual lanes spec and rollout plan (5시간 전). 6) .github: ci(scan): skip the bun cache on a self-hosted runner (15시간 전). 7) .github: ci(scan): run on the org self-hosted runner for private callers (16시간 전). 8) humanymous: feat(browser): add passive humanymous Research Inspector (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-08 21:01 KST. 1) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (11분 전). 2) humanymous: feat(node): qualify linux-x64-gnu addon via separated pilot harness (2시간 전). 3) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (5시간 전). 4) kinekino: docs(spec): close M5 phase 5 Win11 QA evidence and status (5시간 전). 5) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (8시간 전). 6) arks: feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main (11시간 전). 7) arks: docs(spec): sync kinetic virtual lanes spec and rollout plan (11시간 전). 8) .github: ci(scan): skip the bun cache on a self-hosted runner (21시간 전).",
   "activity_items": [
-    {
-      "repo": "kinekino",
-      "url": "https://github.com/modootoday/kinekino",
-      "msg": "refactor(core): contextualize kinekino-core bounded contexts",
-      "when": "1시간 전"
-    },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
-      "msg": "feat(meari): integrate canvas, events, headless, and TSX upgrades (#6)",
+      "msg": "feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8)",
+      "when": "11분 전"
+    },
+    {
+      "repo": "humanymous",
+      "url": "https://github.com/modootoday/humanymous",
+      "msg": "feat(node): qualify linux-x64-gnu addon via separated pilot harness",
       "when": "2시간 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
-      "msg": "feat(contracts): add canvas, event, snapshot, and TSX hook IR (#5)",
-      "when": "4시간 전"
+      "msg": "docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7)",
+      "when": "5시간 전"
+    },
+    {
+      "repo": "kinekino",
+      "url": "https://github.com/modootoday/kinekino",
+      "msg": "docs(spec): close M5 phase 5 Win11 QA evidence and status",
+      "when": "5시간 전"
+    },
+    {
+      "repo": "meari",
+      "url": "https://github.com/modootoday/meari",
+      "msg": "feat(meari): integrate canvas, events, headless, and TSX upgrades (#6)",
+      "when": "8시간 전"
     },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
       "msg": "feat(skills): sync 2.2.0 skills, manifests, docs, and CI checks to main",
-      "when": "5시간 전"
+      "when": "11시간 전"
     },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
       "msg": "docs(spec): sync kinetic virtual lanes spec and rollout plan",
-      "when": "5시간 전"
+      "when": "11시간 전"
     },
     {
       "repo": ".github",
       "url": "https://github.com/modootoday/.github",
       "msg": "ci(scan): skip the bun cache on a self-hosted runner",
-      "when": "15시간 전"
-    },
-    {
-      "repo": ".github",
-      "url": "https://github.com/modootoday/.github",
-      "msg": "ci(scan): run on the org self-hosted runner for private callers",
-      "when": "16시간 전"
-    },
-    {
-      "repo": "humanymous",
-      "url": "https://github.com/modootoday/humanymous",
-      "msg": "feat(browser): add passive humanymous Research Inspector",
-      "when": "1일 전"
+      "when": "21시간 전"
     }
   ],
-  "activity_stamp": "2026-12-08 15:01 KST",
+  "activity_stamp": "2026-12-08 21:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
