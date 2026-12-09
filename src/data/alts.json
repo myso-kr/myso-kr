@@ -1,47 +1,47 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-09 09:01 KST. 1) arks: fix(cli): resolve core.hooksPath and common dir across client hooks (10분 전). 2) humanymous: test(collector): derive expected engine_version from CARGO_PKG_VERSION (42분 전). 3) humanymous: feat(release): align v0.1.1 names and 6-channel OIDC publish pipeline (1시간 전). 4) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (8시간 전). 5) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (12시간 전). 6) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (17시간 전). 7) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (20시간 전). 8) .github: ci(scan): skip the bun cache on a self-hosted runner (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-09 15:01 KST. 1) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (2시간 전). 2) arks: docs(release): sync v2.2.0 changelog ledger to main (3시간 전). 3) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (5시간 전). 4) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (14시간 전). 5) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (18시간 전). 6) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (23시간 전). 7) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (1일 전). 8) .github: ci(scan): skip the bun cache on a self-hosted runner (1일 전).",
   "activity_items": [
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "feat(hooks): read arks as git in the git guards and add git.kinetic_switch",
+      "when": "2시간 전"
+    },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "fix(cli): resolve core.hooksPath and common dir across client hooks",
-      "when": "10분 전"
+      "msg": "docs(release): sync v2.2.0 changelog ledger to main",
+      "when": "3시간 전"
     },
     {
       "repo": "humanymous",
       "url": "https://github.com/modootoday/humanymous",
-      "msg": "test(collector): derive expected engine_version from CARGO_PKG_VERSION",
-      "when": "42분 전"
-    },
-    {
-      "repo": "humanymous",
-      "url": "https://github.com/modootoday/humanymous",
-      "msg": "feat(release): align v0.1.1 names and 6-channel OIDC publish pipeline",
-      "when": "1시간 전"
+      "msg": "chore(release): record npm, PyPI and RubyGems OIDC publisher evidence",
+      "when": "5시간 전"
     },
     {
       "repo": "kinekino",
       "url": "https://github.com/modootoday/kinekino",
       "msg": "docs(spec): close phase C remediation and post-PR-135 evidence",
-      "when": "8시간 전"
+      "when": "14시간 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8)",
-      "when": "12시간 전"
+      "when": "18시간 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7)",
-      "when": "17시간 전"
+      "when": "23시간 전"
     },
     {
       "repo": "meari",
       "url": "https://github.com/modootoday/meari",
       "msg": "feat(meari): integrate canvas, events, headless, and TSX upgrades (#6)",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": ".github",
@@ -50,7 +50,7 @@
       "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-09 09:01 KST",
+  "activity_stamp": "2026-12-09 15:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
