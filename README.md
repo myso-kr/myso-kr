@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 03:01 KST. 1) arks: fix(swarm): return exit 3 on unlanded conflicts and reject unknown lane (23분 전). 2) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (14시간 전). 3) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (17시간 전). 4) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전). 5) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (1일 전). 6) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (1일 전). 7) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (1일 전). 8) .github: ci(scan): skip the bun cache on a self-hosted runner (2일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 09:02 KST. 1) arks: fix(kinetic): use scoped OS lane locks and enforce lease takeover (19분 전). 2) arks: docs(sot): specify scoped OS lane locks and lease takeover (19분 전). 3) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (1시간 전). 4) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (21시간 전). 5) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (23시간 전). 6) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전). 7) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (1일 전). 8) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-10 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-10 09:02 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: fix(swarm): return exit 3 on unlanded conflicts and reject unknown lane (23분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (14시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (17시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(kinetic): use scoped OS lane locks and enforce lease takeover (19분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(sot): specify scoped OS lane locks and lease takeover (19분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (21시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (23시간 전)
 - <a href="https://github.com/modootoday/kinekino">kinekino</a>: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전)
 - <a href="https://github.com/modootoday/meari">meari</a>: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (1일 전)
 - <a href="https://github.com/modootoday/meari">meari</a>: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (1일 전)
-- <a href="https://github.com/modootoday/meari">meari</a>: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (1일 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (2일 전)
 
 </details>
 
