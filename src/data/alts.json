@@ -1,17 +1,17 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 15:01 KST. 1) arks: docs(release): sync v2.2.2 changelog ledger to main (1시간 전). 2) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (7시간 전). 3) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 4) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전). 5) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전). 6) meari: feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8) (1일 전). 7) meari: docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7) (1일 전). 8) meari: feat(meari): integrate canvas, events, headless, and TSX upgrades (#6) (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 21:02 KST. 1) arks: test(ws): read share-cache privilege failure from JSON envelope (15분 전). 2) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전). 3) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 4) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전). 5) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전). 6) .github: ci(scan): skip the bun cache on a self-hosted runner (2일 전). 7) .github: ci(scan): run on the org self-hosted runner for private callers (2일 전). 8) pmcp: chore: release pmcp 0.47.0 (4일 전).",
   "activity_items": [
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "docs(release): sync v2.2.2 changelog ledger to main",
-      "when": "1시간 전"
+      "msg": "test(ws): read share-cache privilege failure from JSON envelope",
+      "when": "15분 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2)",
-      "when": "7시간 전"
+      "when": "13시간 전"
     },
     {
       "repo": "pmcp",
@@ -32,25 +32,25 @@
       "when": "1일 전"
     },
     {
-      "repo": "meari",
-      "url": "https://github.com/modootoday/meari",
-      "msg": "feat(studio): integrate overlays, hooks, CSS effects, and HMR (#8)",
-      "when": "1일 전"
-    },
-    {
-      "repo": "meari",
-      "url": "https://github.com/modootoday/meari",
-      "msg": "docs(spec): freeze Wave A contracts, ADRs, and Wave B stubs (#7)",
-      "when": "1일 전"
-    },
-    {
-      "repo": "meari",
-      "url": "https://github.com/modootoday/meari",
-      "msg": "feat(meari): integrate canvas, events, headless, and TSX upgrades (#6)",
+      "repo": ".github",
+      "url": "https://github.com/modootoday/.github",
+      "msg": "ci(scan): skip the bun cache on a self-hosted runner",
       "when": "2일 전"
+    },
+    {
+      "repo": ".github",
+      "url": "https://github.com/modootoday/.github",
+      "msg": "ci(scan): run on the org self-hosted runner for private callers",
+      "when": "2일 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "chore: release pmcp 0.47.0",
+      "when": "4일 전"
     }
   ],
-  "activity_stamp": "2026-12-10 15:01 KST",
+  "activity_stamp": "2026-12-10 21:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
