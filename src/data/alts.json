@@ -1,17 +1,35 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 21:02 KST. 1) arks: test(ws): read share-cache privilege failure from JSON envelope (15분 전). 2) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전). 3) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 4) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전). 5) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전). 6) .github: ci(scan): skip the bun cache on a self-hosted runner (2일 전). 7) .github: ci(scan): run on the org self-hosted runner for private callers (2일 전). 8) pmcp: chore: release pmcp 0.47.0 (4일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 03:01 KST. 1) arks: fix(kinetic): handle stale lane state after stock git (27분 전). 2) envs: test: join the fake Stripe key at runtime so secret scanning skips it (#1) (27분 전). 3) devtools: chore(tooling): bun 1.4.4, matching the workspace pin (#1) (1시간 전). 4) pmcp: chore(tooling): bun 1.4.4, matching the workspace pin (#3) (1시간 전). 5) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (19시간 전). 6) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 7) .github: ci(scan): skip the bun cache on a self-hosted runner (3일 전). 8) .github: ci(scan): run on the org self-hosted runner for private callers (3일 전).",
   "activity_items": [
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "test(ws): read share-cache privilege failure from JSON envelope",
-      "when": "15분 전"
+      "msg": "fix(kinetic): handle stale lane state after stock git",
+      "when": "27분 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "test: join the fake Stripe key at runtime so secret scanning skips it (#1)",
+      "when": "27분 전"
+    },
+    {
+      "repo": "devtools",
+      "url": "https://github.com/modootoday/devtools",
+      "msg": "chore(tooling): bun 1.4.4, matching the workspace pin (#1)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "chore(tooling): bun 1.4.4, matching the workspace pin (#3)",
+      "when": "1시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2)",
-      "when": "13시간 전"
+      "when": "19시간 전"
     },
     {
       "repo": "pmcp",
@@ -20,37 +38,19 @@
       "when": "1일 전"
     },
     {
-      "repo": "humanymous",
-      "url": "https://github.com/modootoday/humanymous",
-      "msg": "chore(release): record npm, PyPI and RubyGems OIDC publisher evidence",
-      "when": "1일 전"
-    },
-    {
-      "repo": "kinekino",
-      "url": "https://github.com/modootoday/kinekino",
-      "msg": "docs(spec): close phase C remediation and post-PR-135 evidence",
-      "when": "1일 전"
-    },
-    {
       "repo": ".github",
       "url": "https://github.com/modootoday/.github",
       "msg": "ci(scan): skip the bun cache on a self-hosted runner",
-      "when": "2일 전"
+      "when": "3일 전"
     },
     {
       "repo": ".github",
       "url": "https://github.com/modootoday/.github",
       "msg": "ci(scan): run on the org self-hosted runner for private callers",
-      "when": "2일 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore: release pmcp 0.47.0",
-      "when": "4일 전"
+      "when": "3일 전"
     }
   ],
-  "activity_stamp": "2026-12-10 21:02 KST",
+  "activity_stamp": "2026-12-11 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",

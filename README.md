@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-10 21:02 KST. 1) arks: test(ws): read share-cache privilege failure from JSON envelope (15분 전). 2) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전). 3) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 4) humanymous: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전). 5) kinekino: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전). 6) .github: ci(scan): skip the bun cache on a self-hosted runner (2일 전). 7) .github: ci(scan): run on the org self-hosted runner for private callers (2일 전). 8) pmcp: chore: release pmcp 0.47.0 (4일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 03:01 KST. 1) arks: fix(kinetic): handle stale lane state after stock git (27분 전). 2) envs: test: join the fake Stripe key at runtime so secret scanning skips it (#1) (27분 전). 3) devtools: chore(tooling): bun 1.4.4, matching the workspace pin (#1) (1시간 전). 4) pmcp: chore(tooling): bun 1.4.4, matching the workspace pin (#3) (1시간 전). 5) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (19시간 전). 6) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 7) .github: ci(scan): skip the bun cache on a self-hosted runner (3일 전). 8) .github: ci(scan): run on the org self-hosted runner for private callers (3일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-10 21:02 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-11 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: test(ws): read share-cache privilege failure from JSON envelope (15분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (13시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(kinetic): handle stale lane state after stock git (27분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: test: join the fake Stripe key at runtime so secret scanning skips it (#1) (27분 전)
+- <a href="https://github.com/modootoday/devtools">devtools</a>: chore(tooling): bun 1.4.4, matching the workspace pin (#1) (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore(tooling): bun 1.4.4, matching the workspace pin (#3) (1시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (19시간 전)
 - <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): record npm, PyPI and RubyGems OIDC publisher evidence (1일 전)
-- <a href="https://github.com/modootoday/kinekino">kinekino</a>: docs(spec): close phase C remediation and post-PR-135 evidence (1일 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (2일 전)
-- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): run on the org self-hosted runner for private callers (2일 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.47.0 (4일 전)
+- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): skip the bun cache on a self-hosted runner (3일 전)
+- <a href="https://github.com/modootoday/.github">.github</a>: ci(scan): run on the org self-hosted runner for private callers (3일 전)
 
 </details>
 
