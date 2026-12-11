@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 03:01 KST. 1) arks: fix(kinetic): handle stale lane state after stock git (27분 전). 2) envs: test: join the fake Stripe key at runtime so secret scanning skips it (#1) (27분 전). 3) devtools: chore(tooling): bun 1.4.4, matching the workspace pin (#1) (1시간 전). 4) pmcp: chore(tooling): bun 1.4.4, matching the workspace pin (#3) (1시간 전). 5) pmcp: fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2) (19시간 전). 6) pmcp: feat(hooks): read arks as git in the git guards and add git.kinetic_switch (1일 전). 7) .github: ci(scan): skip the bun cache on a self-hosted runner (3일 전). 8) .github: ci(scan): run on the org self-hosted runner for private callers (3일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 09:02 KST. 1) jekyll-theme-modootoday-docs-starter: fix: Theme update reads the latest release with the repository token (3분 전). 2) jekyll-theme-modootoday-landing-starter: fix: Theme update reads the latest release with the repository token (4분 전). 3) jekyll-theme-modootoday-blog-starter: fix: Theme update reads the latest release with the repository token (4분 전). 4) jekyll-theme-modootoday-landing-starter: chore: theme v1.8.2 (8분 전). 5) jekyll-theme-modootoday-docs-starter: chore: theme v1.8.2 (8분 전). 6) jekyll-theme-modootoday-blog-starter: chore: theme v1.8.2 (8분 전). 7) arks: chore(gov): pin playpilot guard to the release permit revision (29분 전). 8) jekyll-theme-modootoday: chore(release): 1.8.2 (35분 전).",
   "activity_items": [
+    {
+      "repo": "jekyll-theme-modootoday-docs-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
+      "msg": "fix: Theme update reads the latest release with the repository token",
+      "when": "3분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-landing-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
+      "msg": "fix: Theme update reads the latest release with the repository token",
+      "when": "4분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "fix: Theme update reads the latest release with the repository token",
+      "when": "4분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-landing-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
+      "msg": "chore: theme v1.8.2",
+      "when": "8분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-docs-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
+      "msg": "chore: theme v1.8.2",
+      "when": "8분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "chore: theme v1.8.2",
+      "when": "8분 전"
+    },
     {
       "repo": "arks",
       "url": "https://github.com/modootoday/arks",
-      "msg": "fix(kinetic): handle stale lane state after stock git",
-      "when": "27분 전"
+      "msg": "chore(gov): pin playpilot guard to the release permit revision",
+      "when": "29분 전"
     },
     {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "test: join the fake Stripe key at runtime so secret scanning skips it (#1)",
-      "when": "27분 전"
-    },
-    {
-      "repo": "devtools",
-      "url": "https://github.com/modootoday/devtools",
-      "msg": "chore(tooling): bun 1.4.4, matching the workspace pin (#1)",
-      "when": "1시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore(tooling): bun 1.4.4, matching the workspace pin (#3)",
-      "when": "1시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "fix(marketplace): write the pmcp-runtime Gemini hook timeout in milliseconds (#2)",
-      "when": "19시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(hooks): read arks as git in the git guards and add git.kinetic_switch",
-      "when": "1일 전"
-    },
-    {
-      "repo": ".github",
-      "url": "https://github.com/modootoday/.github",
-      "msg": "ci(scan): skip the bun cache on a self-hosted runner",
-      "when": "3일 전"
-    },
-    {
-      "repo": ".github",
-      "url": "https://github.com/modootoday/.github",
-      "msg": "ci(scan): run on the org self-hosted runner for private callers",
-      "when": "3일 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(release): 1.8.2",
+      "when": "35분 전"
     }
   ],
-  "activity_stamp": "2026-12-11 03:01 KST",
+  "activity_stamp": "2026-12-11 09:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
