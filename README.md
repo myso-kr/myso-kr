@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 15:01 KST. 1) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (1시간 전). 2) specfold: fix: make the test suite and init --upgrade portable to Windows (#5) (1시간 전). 3) jekyll-theme-modootoday: docs: eleven more demos move into the docs, blog and landing starters (1시간 전). 4) jekyll-theme-modootoday-landing-starter: feat: a download page and a sign-up confirmation page (2시간 전). 5) jekyll-theme-modootoday-blog-starter: feat: a yearly archive page and a post from the year before (2시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: reference, API, search, 404 and redirect demo pages; GitHub code colors (2시간 전). 7) specfold: fix(remotes): do not hold the remote cache lock while loading a remote (#4) (2시간 전). 8) pmcp: ci(codeql): advanced setup that leaves the generated landing bundle out (#5) (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 21:01 KST. 1) specfold: feat(check): L13 skips targets held in submodules that are not checked out (#6) (8분 전). 2) jekyll-theme-modootoday: fix: the copy button no longer covers a long reference signature (22분 전). 3) jekyll-theme-modootoday: fix: a table with screen-reader text in its cells no longer widens a narrow page (22분 전). 4) jekyll-theme-modootoday: fix: a reference signature keeps its old spacing in its new box (22분 전). 5) jekyll-theme-modootoday-saas-starter: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전). 6) jekyll-theme-modootoday-help-center-starter: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전). 7) arks: fix(cli): a failed bisect start leaves no bisect state (#997) (1시간 전). 8) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (7시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-11 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-11 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(security): a scan catalog so a consuming repository can scan this package (#3) (1시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: fix: make the test suite and init --upgrade portable to Windows (#5) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: eleven more demos move into the docs, blog and landing starters (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: feat: a download page and a sign-up confirmation page (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: feat: a yearly archive page and a post from the year before (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: reference, API, search, 404 and redirect demo pages; GitHub code colors (2시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: fix(remotes): do not hold the remote cache lock while loading a remote (#4) (2시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: ci(codeql): advanced setup that leaves the generated landing bundle out (#5) (2시간 전)
+- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(check): L13 skips targets held in submodules that are not checked out (#6) (8분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix: the copy button no longer covers a long reference signature (22분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix: a table with screen-reader text in its cells no longer widens a narrow page (22분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix: a reference signature keeps its old spacing in its new box (22분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(cli): a failed bisect start leaves no bisect state (#997) (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(security): a scan catalog so a consuming repository can scan this package (#3) (7시간 전)
 
 </details>
 

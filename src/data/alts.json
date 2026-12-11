@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 15:01 KST. 1) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (1시간 전). 2) specfold: fix: make the test suite and init --upgrade portable to Windows (#5) (1시간 전). 3) jekyll-theme-modootoday: docs: eleven more demos move into the docs, blog and landing starters (1시간 전). 4) jekyll-theme-modootoday-landing-starter: feat: a download page and a sign-up confirmation page (2시간 전). 5) jekyll-theme-modootoday-blog-starter: feat: a yearly archive page and a post from the year before (2시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: reference, API, search, 404 and redirect demo pages; GitHub code colors (2시간 전). 7) specfold: fix(remotes): do not hold the remote cache lock while loading a remote (#4) (2시간 전). 8) pmcp: ci(codeql): advanced setup that leaves the generated landing bundle out (#5) (2시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 21:01 KST. 1) specfold: feat(check): L13 skips targets held in submodules that are not checked out (#6) (8분 전). 2) jekyll-theme-modootoday: fix: the copy button no longer covers a long reference signature (22분 전). 3) jekyll-theme-modootoday: fix: a table with screen-reader text in its cells no longer widens a narrow page (22분 전). 4) jekyll-theme-modootoday: fix: a reference signature keeps its old spacing in its new box (22분 전). 5) jekyll-theme-modootoday-saas-starter: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전). 6) jekyll-theme-modootoday-help-center-starter: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전). 7) arks: fix(cli): a failed bisect start leaves no bisect state (#997) (1시간 전). 8) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (7시간 전).",
   "activity_items": [
-    {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "chore(security): a scan catalog so a consuming repository can scan this package (#3)",
-      "when": "1시간 전"
-    },
     {
       "repo": "specfold",
       "url": "https://github.com/modootoday/specfold",
-      "msg": "fix: make the test suite and init --upgrade portable to Windows (#5)",
-      "when": "1시간 전"
+      "msg": "feat(check): L13 skips targets held in submodules that are not checked out (#6)",
+      "when": "8분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs: eleven more demos move into the docs, blog and landing starters",
+      "msg": "fix: the copy button no longer covers a long reference signature",
+      "when": "22분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix: a table with screen-reader text in its cells no longer widens a narrow page",
+      "when": "22분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix: a reference signature keeps its old spacing in its new box",
+      "when": "22분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-saas-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
+      "msg": "chore: start from jekyll-theme-modootoday v1.8.2",
+      "when": "41분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-help-center-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
+      "msg": "chore: start from jekyll-theme-modootoday v1.8.2",
+      "when": "41분 전"
+    },
+    {
+      "repo": "arks",
+      "url": "https://github.com/modootoday/arks",
+      "msg": "fix(cli): a failed bisect start leaves no bisect state (#997)",
       "when": "1시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-landing-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
-      "msg": "feat: a download page and a sign-up confirmation page",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-blog-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
-      "msg": "feat: a yearly archive page and a post from the year before",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-docs-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "feat: reference, API, search, 404 and redirect demo pages; GitHub code colors",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "fix(remotes): do not hold the remote cache lock while loading a remote (#4)",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "ci(codeql): advanced setup that leaves the generated landing bundle out (#5)",
-      "when": "2시간 전"
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "chore(security): a scan catalog so a consuming repository can scan this package (#3)",
+      "when": "7시간 전"
     }
   ],
-  "activity_stamp": "2026-12-11 15:01 KST",
+  "activity_stamp": "2026-12-11 21:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
