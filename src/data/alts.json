@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-11 21:01 KST. 1) specfold: feat(check): L13 skips targets held in submodules that are not checked out (#6) (8분 전). 2) jekyll-theme-modootoday: fix: the copy button no longer covers a long reference signature (22분 전). 3) jekyll-theme-modootoday: fix: a table with screen-reader text in its cells no longer widens a narrow page (22분 전). 4) jekyll-theme-modootoday: fix: a reference signature keeps its old spacing in its new box (22분 전). 5) jekyll-theme-modootoday-saas-starter: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전). 6) jekyll-theme-modootoday-help-center-starter: chore: start from jekyll-theme-modootoday v1.8.2 (41분 전). 7) arks: fix(cli): a failed bisect start leaves no bisect state (#997) (1시간 전). 8) envs: chore(security): a scan catalog so a consuming repository can scan this package (#3) (7시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-12 03:01 KST. 1) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (2시간 전). 2) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (2시간 전). 3) jekyll-theme-modootoday-saas-starter: ci: the site check reads the theme version from the remote_theme pin (2시간 전). 4) jekyll-theme-modootoday-saas-starter: chore: theme v1.9.0 (2시간 전). 5) jekyll-theme-modootoday-landing-starter: ci: the site check reads the theme version from the remote_theme pin (2시간 전). 6) jekyll-theme-modootoday-landing-starter: chore: theme v1.9.0 (2시간 전). 7) jekyll-theme-modootoday-blog-starter: ci: the site check reads the theme version from the remote_theme pin (2시간 전). 8) jekyll-theme-modootoday-blog-starter: chore: theme v1.9.0 (2시간 전).",
   "activity_items": [
     {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "feat(check): L13 skips targets held in submodules that are not checked out (#6)",
-      "when": "8분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix: the copy button no longer covers a long reference signature",
-      "when": "22분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix: a table with screen-reader text in its cells no longer widens a narrow page",
-      "when": "22분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix: a reference signature keeps its old spacing in its new box",
-      "when": "22분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-saas-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
-      "msg": "chore: start from jekyll-theme-modootoday v1.8.2",
-      "when": "41분 전"
+      "repo": "jekyll-theme-modootoday-help-center-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
+      "msg": "ci: the site check reads the theme version from the remote_theme pin",
+      "when": "2시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-help-center-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
-      "msg": "chore: start from jekyll-theme-modootoday v1.8.2",
-      "when": "41분 전"
+      "msg": "chore: theme v1.9.0",
+      "when": "2시간 전"
     },
     {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "fix(cli): a failed bisect start leaves no bisect state (#997)",
-      "when": "1시간 전"
+      "repo": "jekyll-theme-modootoday-saas-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
+      "msg": "ci: the site check reads the theme version from the remote_theme pin",
+      "when": "2시간 전"
     },
     {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "chore(security): a scan catalog so a consuming repository can scan this package (#3)",
-      "when": "7시간 전"
+      "repo": "jekyll-theme-modootoday-saas-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
+      "msg": "chore: theme v1.9.0",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-landing-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
+      "msg": "ci: the site check reads the theme version from the remote_theme pin",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-landing-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
+      "msg": "chore: theme v1.9.0",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "ci: the site check reads the theme version from the remote_theme pin",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "chore: theme v1.9.0",
+      "when": "2시간 전"
     }
   ],
-  "activity_stamp": "2026-12-11 21:01 KST",
+  "activity_stamp": "2026-12-12 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
