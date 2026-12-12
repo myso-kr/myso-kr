@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-12 21:02 KST. 1) marketplace: feat(marketplace): extend skill metadata v1 schema, promotion checks, and catalog report (#5) (3분 전). 2) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (20시간 전). 3) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (20시간 전). 4) jekyll-theme-modootoday-saas-starter: ci: the site check reads the theme version from the remote_theme pin (20시간 전). 5) jekyll-theme-modootoday-saas-starter: chore: theme v1.9.0 (20시간 전). 6) jekyll-theme-modootoday-landing-starter: ci: the site check reads the theme version from the remote_theme pin (20시간 전). 7) jekyll-theme-modootoday-landing-starter: chore: theme v1.9.0 (20시간 전). 8) jekyll-theme-modootoday-blog-starter: ci: the site check reads the theme version from the remote_theme pin (20시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-13 03:01 KST. 1) marketplace: feat(marketplace): reinforce Wave 1A open skills and record Codex CLI evals (#6) (37분 전). 2) marketplace: feat(marketplace): extend skill metadata v1 schema, promotion checks, and catalog report (#5) (6시간 전). 3) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (1일 전). 4) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (1일 전). 5) jekyll-theme-modootoday-saas-starter: ci: the site check reads the theme version from the remote_theme pin (1일 전). 6) jekyll-theme-modootoday-saas-starter: chore: theme v1.9.0 (1일 전). 7) jekyll-theme-modootoday-landing-starter: ci: the site check reads the theme version from the remote_theme pin (1일 전). 8) jekyll-theme-modootoday-landing-starter: chore: theme v1.9.0 (1일 전).",
   "activity_items": [
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(marketplace): reinforce Wave 1A open skills and record Codex CLI evals (#6)",
+      "when": "37분 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
       "msg": "feat(marketplace): extend skill metadata v1 schema, promotion checks, and catalog report (#5)",
-      "when": "3분 전"
+      "when": "6시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-help-center-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
       "msg": "ci: the site check reads the theme version from the remote_theme pin",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "jekyll-theme-modootoday-help-center-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
       "msg": "chore: theme v1.9.0",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "jekyll-theme-modootoday-saas-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
       "msg": "ci: the site check reads the theme version from the remote_theme pin",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "jekyll-theme-modootoday-saas-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
       "msg": "chore: theme v1.9.0",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "jekyll-theme-modootoday-landing-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
       "msg": "ci: the site check reads the theme version from the remote_theme pin",
-      "when": "20시간 전"
+      "when": "1일 전"
     },
     {
       "repo": "jekyll-theme-modootoday-landing-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
       "msg": "chore: theme v1.9.0",
-      "when": "20시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-blog-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
-      "msg": "ci: the site check reads the theme version from the remote_theme pin",
-      "when": "20시간 전"
+      "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-12 21:02 KST",
+  "activity_stamp": "2026-12-13 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
