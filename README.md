@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-13 21:01 KST. 1) marketplace: feat(marketplace): add 4 Wave 2B open skills with Codex CLI evals (#10) (2시간 전). 2) marketplace: feat(marketplace): add 4 Wave 2A open skills with Codex CLI evals (#9) (9시간 전). 3) marketplace: feat(marketplace): reinforce Wave 1C open skills and record Codex CLI evals (#8) (11시간 전). 4) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (1일 전). 5) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (1일 전). 6) jekyll-theme-modootoday-saas-starter: ci: the site check reads the theme version from the remote_theme pin (1일 전). 7) jekyll-theme-modootoday-saas-starter: chore: theme v1.9.0 (1일 전). 8) jekyll-theme-modootoday-landing-starter: ci: the site check reads the theme version from the remote_theme pin (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-14 03:01 KST. 1) marketplace: feat(marketplace): add Wave 5 skills, ko.md enrichments, and recover 3 held skills (#12) (3시간 전). 2) marketplace: feat(guards): extend open English-surface and emoji checks to free and paid tiers (#11) (4시간 전). 3) marketplace: feat(marketplace): add 4 Wave 2B open skills with Codex CLI evals (#10) (8시간 전). 4) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전). 5) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (2일 전). 6) jekyll-theme-modootoday-saas-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전). 7) jekyll-theme-modootoday-saas-starter: chore: theme v1.9.0 (2일 전). 8) jekyll-theme-modootoday-landing-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-13 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-14 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 4 Wave 2B open skills with Codex CLI evals (#10) (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 4 Wave 2A open skills with Codex CLI evals (#9) (9시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): reinforce Wave 1C open skills and record Codex CLI evals (#8) (11시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: ci: the site check reads the theme version from the remote_theme pin (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: chore: theme v1.9.0 (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: ci: the site check reads the theme version from the remote_theme pin (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: chore: theme v1.9.0 (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: ci: the site check reads the theme version from the remote_theme pin (1일 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add Wave 5 skills, ko.md enrichments, and recover 3 held skills (#12) (3시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(guards): extend open English-surface and emoji checks to free and paid tiers (#11) (4시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 4 Wave 2B open skills with Codex CLI evals (#10) (8시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: ci: the site check reads the theme version from the remote_theme pin (2일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: chore: theme v1.9.0 (2일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: ci: the site check reads the theme version from the remote_theme pin (2일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: chore: theme v1.9.0 (2일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: ci: the site check reads the theme version from the remote_theme pin (2일 전)
 
 </details>
 
