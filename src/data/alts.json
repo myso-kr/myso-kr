@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-14 21:01 KST. 1) specfold: feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7) (5시간 전). 2) jekyll-theme-modootoday: ci: a browser install survives a failing Microsoft apt source (5시간 전). 3) jekyll-theme-modootoday: fix(starters): a theme update no longer has to change the Pages workflow (6시간 전). 4) jekyll-theme-modootoday: docs: AGENTS.md is the short form again, under 4 KB (6시간 전). 5) marketplace: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (7시간 전). 6) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (12시간 전). 7) marketplace: i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14) (15시간 전). 8) pmcp: chore: release pmcp 0.48.0 (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 03:01 KST. 1) marketplace: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (3시간 전). 2) specfold: release: 0.18.0 (4시간 전). 3) specfold: feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7) (11시간 전). 4) jekyll-theme-modootoday: ci: a browser install survives a failing Microsoft apt source (11시간 전). 5) jekyll-theme-modootoday: fix(starters): a theme update no longer has to change the Pages workflow (12시간 전). 6) jekyll-theme-modootoday: docs: AGENTS.md is the short form again, under 4 KB (12시간 전). 7) marketplace: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (13시간 전). 8) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (18시간 전).",
   "activity_items": [
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17)",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "specfold",
+      "url": "https://github.com/modootoday/specfold",
+      "msg": "release: 0.18.0",
+      "when": "4시간 전"
+    },
     {
       "repo": "specfold",
       "url": "https://github.com/modootoday/specfold",
       "msg": "feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7)",
-      "when": "5시간 전"
+      "when": "11시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "ci: a browser install survives a failing Microsoft apt source",
-      "when": "5시간 전"
+      "when": "11시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "fix(starters): a theme update no longer has to change the Pages workflow",
-      "when": "6시간 전"
+      "when": "12시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "docs: AGENTS.md is the short form again, under 4 KB",
-      "when": "6시간 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16)",
-      "when": "7시간 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15)",
       "when": "12시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14)",
-      "when": "15시간 전"
+      "msg": "feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16)",
+      "when": "13시간 전"
     },
     {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "chore: release pmcp 0.48.0",
-      "when": "2일 전"
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15)",
+      "when": "18시간 전"
     }
   ],
-  "activity_stamp": "2026-12-14 21:01 KST",
+  "activity_stamp": "2026-12-15 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
