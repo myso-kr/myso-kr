@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-14 09:02 KST. 1) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (54분 전). 2) marketplace: i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14) (3시간 전). 3) marketplace: growth-community(0.8.1): verify creator-topic-discovery consult gate on codex-cli (#13) (5시간 전). 4) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전). 5) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (2일 전). 6) jekyll-theme-modootoday-saas-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전). 7) jekyll-theme-modootoday-saas-starter: chore: theme v1.9.0 (2일 전). 8) jekyll-theme-modootoday-landing-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-14 15:02 KST. 1) jekyll-theme-modootoday: fix(starters): a theme update no longer has to change the Pages workflow (10분 전). 2) jekyll-theme-modootoday: docs: AGENTS.md is the short form again, under 4 KB (10분 전). 3) marketplace: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (1시간 전). 4) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (6시간 전). 5) marketplace: i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14) (9시간 전). 6) pmcp: chore: release pmcp 0.48.0 (2일 전). 7) jekyll-theme-modootoday-help-center-starter: ci: the site check reads the theme version from the remote_theme pin (2일 전). 8) jekyll-theme-modootoday-help-center-starter: chore: theme v1.9.0 (2일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-14 09:02 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-14 15:02 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (54분 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14) (3시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: growth-community(0.8.1): verify creator-topic-discovery consult gate on codex-cli (#13) (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(starters): a theme update no longer has to change the Pages workflow (10분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: AGENTS.md is the short form again, under 4 KB (10분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (6시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: i18n(open): enforce and ship references/catalog.{ko,ja}.md across all 348 open skills (#14) (9시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.48.0 (2일 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: ci: the site check reads the theme version from the remote_theme pin (2일 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: chore: theme v1.9.0 (2일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: ci: the site check reads the theme version from the remote_theme pin (2일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: chore: theme v1.9.0 (2일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: ci: the site check reads the theme version from the remote_theme pin (2일 전)
 
 </details>
 
