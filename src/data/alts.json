@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 03:01 KST. 1) marketplace: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (3시간 전). 2) specfold: release: 0.18.0 (4시간 전). 3) specfold: feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7) (11시간 전). 4) jekyll-theme-modootoday: ci: a browser install survives a failing Microsoft apt source (11시간 전). 5) jekyll-theme-modootoday: fix(starters): a theme update no longer has to change the Pages workflow (12시간 전). 6) jekyll-theme-modootoday: docs: AGENTS.md is the short form again, under 4 KB (12시간 전). 7) marketplace: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (13시간 전). 8) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (18시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 09:02 KST. 1) jekyll-theme-modootoday: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (47분 전). 2) jekyll-theme-modootoday: chore: the changelog lists the season fix (47분 전). 3) jekyll-theme-modootoday-podcast-starter: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전). 4) jekyll-theme-modootoday-conference-starter: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전). 5) arks: chore(gov): pin playpilot guard to the release permit gh release rev (1시간 전). 6) jekyll-theme-modootoday: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전). 7) playpilot: feat(guard): let a release permit cover the tag's GitHub release (#66) (1시간 전). 8) jekyll-theme-modootoday-blog-starter: chore: the news page moves to the newsroom starter (2시간 전).",
   "activity_items": [
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17)",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "release: 0.18.0",
-      "when": "4시간 전"
-    },
-    {
-      "repo": "specfold",
-      "url": "https://github.com/modootoday/specfold",
-      "msg": "feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7)",
-      "when": "11시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix(layouts): an episode's kicker reads Season 1, not Season [n] 1",
+      "when": "47분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "ci: a browser install survives a failing Microsoft apt source",
-      "when": "11시간 전"
+      "msg": "chore: the changelog lists the season fix",
+      "when": "47분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-podcast-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
+      "msg": "chore: start from jekyll-theme-modootoday v1.9.0",
+      "when": "58분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-conference-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-conference-starter",
+      "msg": "chore: start from jekyll-theme-modootoday v1.9.0",
+      "when": "58분 전"
+    },
+    {
+      "repo": "arks",
+      "url": "https://github.com/modootoday/arks",
+      "msg": "chore(gov): pin playpilot guard to the release permit gh release rev",
+      "when": "1시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(starters): a theme update no longer has to change the Pages workflow",
-      "when": "12시간 전"
+      "msg": "feat: eight more demos move into the new company, oss, course and newsroom starters",
+      "when": "1시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs: AGENTS.md is the short form again, under 4 KB",
-      "when": "12시간 전"
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "feat(guard): let a release permit cover the tag's GitHub release (#66)",
+      "when": "1시간 전"
     },
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16)",
-      "when": "13시간 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15)",
-      "when": "18시간 전"
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "chore: the news page moves to the newsroom starter",
+      "when": "2시간 전"
     }
   ],
-  "activity_stamp": "2026-12-15 03:01 KST",
+  "activity_stamp": "2026-12-15 09:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",

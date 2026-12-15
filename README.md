@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 03:01 KST. 1) marketplace: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (3시간 전). 2) specfold: release: 0.18.0 (4시간 전). 3) specfold: feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7) (11시간 전). 4) jekyll-theme-modootoday: ci: a browser install survives a failing Microsoft apt source (11시간 전). 5) jekyll-theme-modootoday: fix(starters): a theme update no longer has to change the Pages workflow (12시간 전). 6) jekyll-theme-modootoday: docs: AGENTS.md is the short form again, under 4 KB (12시간 전). 7) marketplace: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (13시간 전). 8) marketplace: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (18시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 09:02 KST. 1) jekyll-theme-modootoday: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (47분 전). 2) jekyll-theme-modootoday: chore: the changelog lists the season fix (47분 전). 3) jekyll-theme-modootoday-podcast-starter: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전). 4) jekyll-theme-modootoday-conference-starter: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전). 5) arks: chore(gov): pin playpilot guard to the release permit gh release rev (1시간 전). 6) jekyll-theme-modootoday: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전). 7) playpilot: feat(guard): let a release permit cover the tag's GitHub release (#66) (1시간 전). 8) jekyll-theme-modootoday-blog-starter: chore: the news page moves to the newsroom starter (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-15 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-15 09:02 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave7): add 4 pitch/music open skills and recover 2 Wave 6 held skills (#17) (3시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: release: 0.18.0 (4시간 전)
-- <a href="https://github.com/modootoday/specfold">specfold</a>: feat(check): a remote that declares itself a subset reports ids it does not hold as warnings (#7) (11시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: ci: a browser install survives a failing Microsoft apt source (11시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(starters): a theme update no longer has to change the Pages workflow (12시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: AGENTS.md is the short form again, under 4 KB (12시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave6): add 17 open skills across systems, graphics, game-engines, 3d-vfx, video, and session-craft (#16) (13시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(open): normalize Use when and Not for boundaries across 34 SKILL.md descriptions (#15) (18시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (47분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore: the changelog lists the season fix (47분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: chore(gov): pin playpilot guard to the release permit gh release rev (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(guard): let a release permit cover the tag's GitHub release (#66) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: chore: the news page moves to the newsroom starter (2시간 전)
 
 </details>
 
