@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 21:01 KST. 1) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (3시간 전). 2) jekyll-theme-modootoday: chore(release): the 1.10.0 Visual line names what the visual run reported (6시간 전). 3) jekyll-theme-modootoday: chore(release): 1.10.0 (6시간 전). 4) marketplace: feat(agent-orchestration): add skill-catalog-workflow-planner over existing MCP primitives (#21) (6시간 전). 5) marketplace: feat(wave9): add 10 GPT-6.3 Astra one-prompt video, 3D, shader, audio &amp; web game skills (#20) (8시간 전). 6) jekyll-theme-modootoday: feat: the filter demo moves into the new marketplace starter (10시간 전). 7) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (11시간 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: start from jekyll-theme-modootoday v1.9.0 (11시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 03:01 KST. 1) jekyll-theme-modootoday: feat: a site sets its color from three inputs mixed in oklab (#34) (1시간 전). 2) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1시간 전). 3) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (3시간 전). 4) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (9시간 전). 5) jekyll-theme-modootoday: chore(release): the 1.10.0 Visual line names what the visual run reported (12시간 전). 6) jekyll-theme-modootoday: chore(release): 1.10.0 (12시간 전). 7) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (17시간 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: start from jekyll-theme-modootoday v1.9.0 (17시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-15 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-16 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (3시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.10.0 Visual line names what the visual run reported (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.10.0 (6시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(agent-orchestration): add skill-catalog-workflow-planner over existing MCP primitives (#21) (6시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave9): add 10 GPT-6.3 Astra one-prompt video, 3D, shader, audio & web game skills (#20) (8시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: the filter demo moves into the new marketplace starter (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: the submit page filters its categories and fields (11시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (11시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: a site sets its color from three inputs mixed in oklab (#34) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (3시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (9시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.10.0 Visual line names what the visual run reported (12시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.10.0 (12시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: the submit page filters its categories and fields (17시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (17시간 전)
 
 </details>
 
