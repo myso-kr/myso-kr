@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 09:02 KST. 1) jekyll-theme-modootoday: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (47분 전). 2) jekyll-theme-modootoday: chore: the changelog lists the season fix (47분 전). 3) jekyll-theme-modootoday-podcast-starter: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전). 4) jekyll-theme-modootoday-conference-starter: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전). 5) arks: chore(gov): pin playpilot guard to the release permit gh release rev (1시간 전). 6) jekyll-theme-modootoday: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전). 7) playpilot: feat(guard): let a release permit cover the tag's GitHub release (#66) (1시간 전). 8) jekyll-theme-modootoday-blog-starter: chore: the news page moves to the newsroom starter (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-15 15:01 KST. 1) jekyll-theme-modootoday: chore(release): the 1.10.0 Visual line names what the visual run reported (27분 전). 2) jekyll-theme-modootoday: chore(release): 1.10.0 (54분 전). 3) marketplace: feat(agent-orchestration): add skill-catalog-workflow-planner over existing MCP primitives (#21) (54분 전). 4) marketplace: feat(wave9): add 10 GPT-6.3 Astra one-prompt video, 3D, shader, audio &amp; web game skills (#20) (2시간 전). 5) jekyll-theme-modootoday: feat: the filter demo moves into the new marketplace starter (4시간 전). 6) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (5시간 전). 7) jekyll-theme-modootoday-marketplace-starter: chore: start from jekyll-theme-modootoday v1.9.0 (5시간 전). 8) jekyll-theme-modootoday-podcast-starter: chore: start from jekyll-theme-modootoday v1.9.0 (6시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-15 09:02 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-15 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(layouts): an episode's kicker reads Season 1, not Season [n] 1 (47분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore: the changelog lists the season fix (47분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (58분 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: chore(gov): pin playpilot guard to the release permit gh release rev (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: eight more demos move into the new company, oss, course and newsroom starters (1시간 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(guard): let a release permit cover the tag's GitHub release (#66) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: chore: the news page moves to the newsroom starter (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.10.0 Visual line names what the visual run reported (27분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.10.0 (54분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(agent-orchestration): add skill-catalog-workflow-planner over existing MCP primitives (#21) (54분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave9): add 10 GPT-6.3 Astra one-prompt video, 3D, shader, audio & web game skills (#20) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: the filter demo moves into the new marketplace starter (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: the submit page filters its categories and fields (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (6시간 전)
 
 </details>
 
