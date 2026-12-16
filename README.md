@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 15:01 KST. 1) jekyll-theme-modootoday: feat: the stage preset, which starts dark (#41) (5시간 전). 2) jekyll-theme-modootoday: feat: the editorial, product and terminal presets (#40) (5시간 전). 3) jekyll-theme-modootoday: feat: a site picks the studio preset with one setting (#39) (6시간 전). 4) pmcp: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (11시간 전). 5) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (13시간 전). 6) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (15시간 전). 7) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (21시간 전). 8) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 21:01 KST. 1) jekyll-theme-modootoday: ci: the starter gitlinks job prints short submodule diffs when a shallow clone lacks parents (3시간 전). 2) jekyll-theme-modootoday: chore(release): the 1.11.0 Visual line names what the visual run reported (4시간 전). 3) jekyll-theme-modootoday: chore(release): 1.11.0 (4시간 전). 4) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (1일 전). 5) jekyll-theme-modootoday-marketplace-starter: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전). 6) jekyll-theme-modootoday-podcast-starter: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전). 7) jekyll-theme-modootoday-conference-starter: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전). 8) jekyll-theme-modootoday-newsroom-starter: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-16 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-16 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: the stage preset, which starts dark (#41) (5시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: the editorial, product and terminal presets (#40) (5시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: a site picks the studio preset with one setting (#39) (6시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (11시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (13시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (15시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (21시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: ci: the starter gitlinks job prints short submodule diffs when a shallow clone lacks parents (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): the 1.11.0 Visual line names what the visual run reported (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.11.0 (4시간 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: the submit page filters its categories and fields (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: chore: start from jekyll-theme-modootoday v1.9.0 (1일 전)
 
 </details>
 
