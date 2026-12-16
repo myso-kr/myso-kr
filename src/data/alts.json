@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 03:01 KST. 1) jekyll-theme-modootoday: feat: a site sets its color from three inputs mixed in oklab (#34) (1시간 전). 2) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (1시간 전). 3) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (3시간 전). 4) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (9시간 전). 5) jekyll-theme-modootoday: chore(release): the 1.10.0 Visual line names what the visual run reported (12시간 전). 6) jekyll-theme-modootoday: chore(release): 1.10.0 (12시간 전). 7) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (17시간 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: start from jekyll-theme-modootoday v1.9.0 (17시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-16 09:02 KST. 1) jekyll-theme-modootoday: feat: a site picks the studio preset with one setting (#39) (8분 전). 2) jekyll-theme-modootoday: feat: embeds can wait behind a link until the reader selects them (#38) (1시간 전). 3) jekyll-theme-modootoday: feat: details and FAQ items can share one name so only one stays open (#37) (1시간 전). 4) pmcp: feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12) (5시간 전). 5) marketplace: fix(education): remove free-tier skill slug from open description and catalog i18n (#24) (7시간 전). 6) marketplace: feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23) (9시간 전). 7) marketplace: feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22) (15시간 전). 8) jekyll-theme-modootoday-marketplace-starter: feat: the submit page filters its categories and fields (23시간 전).",
   "activity_items": [
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "feat: a site sets its color from three inputs mixed in oklab (#34)",
+      "msg": "feat: a site picks the studio preset with one setting (#39)",
+      "when": "8분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "feat: embeds can wait behind a link until the reader selects them (#38)",
       "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "feat: details and FAQ items can share one name so only one stays open (#37)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "feat(http): add optional per-caller resolveCatalog to createSkillHttpHandler (#12)",
+      "when": "5시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
       "msg": "fix(education): remove free-tier skill slug from open description and catalog i18n (#24)",
-      "when": "1시간 전"
+      "when": "7시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
       "msg": "feat(wave11): add 5 practical SMB/education/freelance/vet skills and verify on Codex (#23)",
-      "when": "3시간 전"
+      "when": "9시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
       "msg": "feat(marketplace): add 6 Wave 10 domain plugins and record audio-production boundary (#22)",
-      "when": "9시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): the 1.10.0 Visual line names what the visual run reported",
-      "when": "12시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 1.10.0",
-      "when": "12시간 전"
+      "when": "15시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-marketplace-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
       "msg": "feat: the submit page filters its categories and fields",
-      "when": "17시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-marketplace-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
-      "msg": "chore: start from jekyll-theme-modootoday v1.9.0",
-      "when": "17시간 전"
+      "when": "23시간 전"
     }
   ],
-  "activity_stamp": "2026-12-16 03:01 KST",
+  "activity_stamp": "2026-12-16 09:02 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
