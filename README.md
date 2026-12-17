@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 15:01 KST. 1) envs: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (10분 전). 2) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (41분 전). 3) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (42분 전). 4) jekyll-theme-modootoday-oss-starter: chore: render the showcase bar config (42분 전). 5) jekyll-theme-modootoday-portfolio-starter: chore: render the showcase bar config (42분 전). 6) jekyll-theme-modootoday-help-center-starter: chore: render the showcase bar config (42분 전). 7) jekyll-theme-modootoday-blog-starter: chore: render the showcase bar config (42분 전). 8) pmcp: chore: release pmcp 0.49.1 (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 21:01 KST. 1) jekyll-theme-modootoday: docs(spec): measure render-blocking stylesheets for E10 (2분 전). 2) jekyll-theme-modootoday: test(docs): read configuration keys from the key tables only (8분 전). 3) jekyll-theme-modootoday: docs(guides): name the crawler table's policies so they read as values (8분 전). 4) envs: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전). 5) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (6시간 전). 6) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (6시간 전). 7) jekyll-theme-modootoday-oss-starter: chore: render the showcase bar config (6시간 전). 8) jekyll-theme-modootoday-portfolio-starter: chore: render the showcase bar config (6시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-17 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-17 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (10분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: render the showcase bar config (41분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: chore: render the showcase bar config (42분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: chore: render the showcase bar config (42분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-portfolio-starter">jekyll-theme-modootoday-portfolio-starter</a>: chore: render the showcase bar config (42분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: chore: render the showcase bar config (42분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: chore: render the showcase bar config (42분 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.49.1 (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): measure render-blocking stylesheets for E10 (2분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): read configuration keys from the key tables only (8분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(guides): name the crawler table's policies so they read as values (8분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: render the showcase bar config (6시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: chore: render the showcase bar config (6시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: chore: render the showcase bar config (6시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-portfolio-starter">jekyll-theme-modootoday-portfolio-starter</a>: chore: render the showcase bar config (6시간 전)
 
 </details>
 
