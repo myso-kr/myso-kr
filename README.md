@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 03:01 KST. 1) jekyll-theme-modootoday: perf(css): the core sheet cap is re-measured at 5,120 bytes gzip (1시간 전). 2) jekyll-theme-modootoday: docs(adr): the core sheet cap is re-measured after 1.11.0 (1시간 전). 3) jekyll-theme-modootoday: feat: chart series follow the site's color accent (2시간 전). 4) jekyll-theme-modootoday-podcast-starter: feat: the site uses the stage preset (4시간 전). 5) jekyll-theme-modootoday-conference-starter: feat: the site uses the stage preset (4시간 전). 6) jekyll-theme-modootoday-oss-starter: feat: the site uses the terminal preset (4시간 전). 7) jekyll-theme-modootoday-docs-starter: feat: the site uses the terminal preset (4시간 전). 8) jekyll-theme-modootoday-marketplace-starter: feat: the site uses the product preset (4시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 09:01 KST. 1) envs: feat(crypto): envs-crypto primitives and the version 4 reader (#6) (13분 전). 2) jekyll-theme-modootoday-oss-starter: fix: a share image for link previews (19분 전). 3) jekyll-theme-modootoday-help-center-starter: fix: a share image for link previews (19분 전). 4) jekyll-theme-modootoday-marketplace-starter: fix: a share image and avatars that fit the round crop (20분 전). 5) jekyll-theme-modootoday-company-starter: fix: a share image and avatars that fit the round crop (20분 전). 6) jekyll-theme-modootoday-saas-starter: fix: a share image for link previews (20분 전). 7) jekyll-theme-modootoday-course-starter: fix: a share image for link previews (20분 전). 8) jekyll-theme-modootoday-marketplace-starter: fix: audit fixes for theme 1.13 (26분 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-17 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-17 09:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: perf(css): the core sheet cap is re-measured at 5,120 bytes gzip (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(adr): the core sheet cap is re-measured after 1.11.0 (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat: chart series follow the site's color accent (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: feat: the site uses the stage preset (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: feat: the site uses the stage preset (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: feat: the site uses the terminal preset (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: the site uses the terminal preset (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: the site uses the product preset (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(crypto): envs-crypto primitives and the version 4 reader (#6) (13분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: fix: a share image for link previews (19분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: fix: a share image for link previews (19분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: fix: a share image and avatars that fit the round crop (20분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-company-starter">jekyll-theme-modootoday-company-starter</a>: fix: a share image and avatars that fit the round crop (20분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: fix: a share image for link previews (20분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: fix: a share image for link previews (20분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: fix: audit fixes for theme 1.13 (26분 전)
 
 </details>
 
