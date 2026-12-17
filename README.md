@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 21:01 KST. 1) jekyll-theme-modootoday: docs(spec): measure render-blocking stylesheets for E10 (2분 전). 2) jekyll-theme-modootoday: test(docs): read configuration keys from the key tables only (8분 전). 3) jekyll-theme-modootoday: docs(guides): name the crawler table's policies so they read as values (8분 전). 4) envs: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전). 5) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (6시간 전). 6) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (6시간 전). 7) jekyll-theme-modootoday-oss-starter: chore: render the showcase bar config (6시간 전). 8) jekyll-theme-modootoday-portfolio-starter: chore: render the showcase bar config (6시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 03:01 KST. 1) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (1시간 전). 2) envs: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (3시간 전). 3) jekyll-theme-modootoday: docs(layouts): shoot the previews again from the bumped starters (3시간 전). 4) jekyll-theme-modootoday: docs(layouts): previews follow the docs toggle and come from fresh builds (3시간 전). 5) jekyll-theme-modootoday: chore(starters): bump company, conference, docs, landing, marketplace, newsroom and saas (3시간 전). 6) envs: feat(import): read envs 0.x catalogs and import them as version 5 (P3 PR 4) (#11) (5시간 전). 7) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (12시간 전). 8) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (12시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-17 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-18 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): measure render-blocking stylesheets for E10 (2분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): read configuration keys from the key tables only (8분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(guides): name the crawler table's policies so they read as values (8분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: render the showcase bar config (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: chore: render the showcase bar config (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: chore: render the showcase bar config (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-portfolio-starter">jekyll-theme-modootoday-portfolio-starter</a>: chore: render the showcase bar config (6시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(layouts): shoot the previews again from the bumped starters (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(layouts): previews follow the docs toggle and come from fresh builds (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): bump company, conference, docs, landing, marketplace, newsroom and saas (3시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(import): read envs 0.x catalogs and import them as version 5 (P3 PR 4) (#11) (5시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: render the showcase bar config (12시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: chore: render the showcase bar config (12시간 전)
 
 </details>
 

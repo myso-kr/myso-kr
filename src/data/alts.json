@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-17 21:01 KST. 1) jekyll-theme-modootoday: docs(spec): measure render-blocking stylesheets for E10 (2분 전). 2) jekyll-theme-modootoday: test(docs): read configuration keys from the key tables only (8분 전). 3) jekyll-theme-modootoday: docs(guides): name the crawler table's policies so they read as values (8분 전). 4) envs: test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10) (6시간 전). 5) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (6시간 전). 6) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (6시간 전). 7) jekyll-theme-modootoday-oss-starter: chore: render the showcase bar config (6시간 전). 8) jekyll-theme-modootoday-portfolio-starter: chore: render the showcase bar config (6시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 03:01 KST. 1) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (1시간 전). 2) envs: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (3시간 전). 3) jekyll-theme-modootoday: docs(layouts): shoot the previews again from the bumped starters (3시간 전). 4) jekyll-theme-modootoday: docs(layouts): previews follow the docs toggle and come from fresh builds (3시간 전). 5) jekyll-theme-modootoday: chore(starters): bump company, conference, docs, landing, marketplace, newsroom and saas (3시간 전). 6) envs: feat(import): read envs 0.x catalogs and import them as version 5 (P3 PR 4) (#11) (5시간 전). 7) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (12시간 전). 8) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (12시간 전).",
   "activity_items": [
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(spec): measure render-blocking stylesheets for E10",
-      "when": "2분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "test(docs): read configuration keys from the key tables only",
-      "when": "8분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(guides): name the crawler table's policies so they read as values",
-      "when": "8분 전"
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13)",
+      "when": "1시간 전"
     },
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
-      "msg": "test(vectors): v5 known-answer vectors, valid and refused (P3 3c) (#10)",
-      "when": "6시간 전"
+      "msg": "feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12)",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(layouts): shoot the previews again from the bumped starters",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(layouts): previews follow the docs toggle and come from fresh builds",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(starters): bump company, conference, docs, landing, marketplace, newsroom and saas",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(import): read envs 0.x catalogs and import them as version 5 (P3 PR 4) (#11)",
+      "when": "5시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-podcast-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
       "msg": "chore: render the showcase bar config",
-      "when": "6시간 전"
+      "when": "12시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-course-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-course-starter",
       "msg": "chore: render the showcase bar config",
-      "when": "6시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-oss-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-oss-starter",
-      "msg": "chore: render the showcase bar config",
-      "when": "6시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-portfolio-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-portfolio-starter",
-      "msg": "chore: render the showcase bar config",
-      "when": "6시간 전"
+      "when": "12시간 전"
     }
   ],
-  "activity_stamp": "2026-12-17 21:01 KST",
+  "activity_stamp": "2026-12-18 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
