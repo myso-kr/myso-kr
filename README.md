@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 21:01 KST. 1) arks: feat(mcp): enforce policy/leases, error codes, and 8 Kinetic tools (6시간 전). 2) arks: feat(cli): add policy/confinement error codes and effects parity (6시간 전). 3) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (10시간 전). 4) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (10시간 전). 5) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (10시간 전). 6) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (13시간 전). 7) datalab-extension-autopilot: docs: route conduct reports to support@modoo.today (#9) (14시간 전). 8) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (16시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 03:01 KST. 1) pmcp: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (1분 전). 2) pmcp: feat(tui): raise session and group memory ceilings for monorepo tooling (1분 전). 3) pmcp: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (54분 전). 4) arks: feat(mcp): enforce policy/leases, error codes, and 8 Kinetic tools (12시간 전). 5) arks: feat(cli): add policy/confinement error codes and effects parity (12시간 전). 6) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (16시간 전). 7) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (16시간 전). 8) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (16시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-18 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-19 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: feat(mcp): enforce policy/leases, error codes, and 8 Kinetic tools (6시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: feat(cli): add policy/confinement error codes and effects parity (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (10시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (10시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (13시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs: route conduct reports to support@modoo.today (#9) (14시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (16시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (1분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui): raise session and group memory ceilings for monorepo tooling (1분 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (54분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: feat(mcp): enforce policy/leases, error codes, and 8 Kinetic tools (12시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: feat(cli): add policy/confinement error codes and effects parity (12시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (16시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (16시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (16시간 전)
 
 </details>
 
