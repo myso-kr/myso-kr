@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 03:01 KST. 1) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (1시간 전). 2) envs: feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12) (3시간 전). 3) jekyll-theme-modootoday: docs(layouts): shoot the previews again from the bumped starters (3시간 전). 4) jekyll-theme-modootoday: docs(layouts): previews follow the docs toggle and come from fresh builds (3시간 전). 5) jekyll-theme-modootoday: chore(starters): bump company, conference, docs, landing, marketplace, newsroom and saas (3시간 전). 6) envs: feat(import): read envs 0.x catalogs and import them as version 5 (P3 PR 4) (#11) (5시간 전). 7) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (12시간 전). 8) jekyll-theme-modootoday-course-starter: chore: render the showcase bar config (12시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 09:01 KST. 1) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (1시간 전). 2) datalab-extension-autopilot: docs: route conduct reports to support@modoo.today (#9) (2시간 전). 3) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (4시간 전). 4) jekyll-theme-modootoday: test(detail): match the escaped employment label without a nested quantifier (4시간 전). 5) jekyll-theme-modootoday: test(check): the robots stub test context answers mtc (4시간 전). 6) jekyll-theme-modootoday: fix(figure): illustrations scale by their own class, not :not(.mt-diagram) (4시간 전). 7) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (7시간 전). 8) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (18시간 전).",
   "activity_items": [
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
-      "msg": "feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13)",
+      "msg": "feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15)",
       "when": "1시간 전"
     },
     {
-      "repo": "envs",
-      "url": "https://github.com/modootoday/envs",
-      "msg": "feat(keys): key providers, identity files and a writing v4 import (P3 PR 5a) (#12)",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(layouts): shoot the previews again from the bumped starters",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(layouts): previews follow the docs toggle and come from fresh builds",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(starters): bump company, conference, docs, landing, marketplace, newsroom and saas",
-      "when": "3시간 전"
+      "repo": "datalab-extension-autopilot",
+      "url": "https://github.com/modootoday/datalab-extension-autopilot",
+      "msg": "docs: route conduct reports to support@modoo.today (#9)",
+      "when": "2시간 전"
     },
     {
       "repo": "envs",
       "url": "https://github.com/modootoday/envs",
-      "msg": "feat(import): read envs 0.x catalogs and import them as version 5 (P3 PR 4) (#11)",
-      "when": "5시간 전"
+      "msg": "feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14)",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "test(detail): match the escaped employment label without a nested quantifier",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "test(check): the robots stub test context answers mtc",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix(figure): illustrations scale by their own class, not :not(.mt-diagram)",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13)",
+      "when": "7시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-podcast-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
       "msg": "chore: render the showcase bar config",
-      "when": "12시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-course-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-course-starter",
-      "msg": "chore: render the showcase bar config",
-      "when": "12시간 전"
+      "when": "18시간 전"
     }
   ],
-  "activity_stamp": "2026-12-18 03:01 KST",
+  "activity_stamp": "2026-12-18 09:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
