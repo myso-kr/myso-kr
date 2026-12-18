@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 09:01 KST. 1) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (1시간 전). 2) datalab-extension-autopilot: docs: route conduct reports to support@modoo.today (#9) (2시간 전). 3) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (4시간 전). 4) jekyll-theme-modootoday: test(detail): match the escaped employment label without a nested quantifier (4시간 전). 5) jekyll-theme-modootoday: test(check): the robots stub test context answers mtc (4시간 전). 6) jekyll-theme-modootoday: fix(figure): illustrations scale by their own class, not :not(.mt-diagram) (4시간 전). 7) envs: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (7시간 전). 8) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (18시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-18 15:01 KST. 1) arks: feat(submodule): capture sandbox gitlinks, share keeps, and --gitlink-ff (53분 전). 2) arks: feat(kinetic): add gitlink absorb, ancestry helpers, and FF merge policy (53분 전). 3) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (4시간 전). 4) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (4시간 전). 5) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (4시간 전). 6) envs: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (7시간 전). 7) datalab-extension-autopilot: docs: route conduct reports to support@modoo.today (#9) (8시간 전). 8) envs: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (10시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-18 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-18 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (1시간 전)
-- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs: route conduct reports to support@modoo.today (#9) (2시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(detail): match the escaped employment label without a nested quantifier (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(check): the robots stub test context answers mtc (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(figure): illustrations scale by their own class, not :not(.mt-diagram) (4시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(keys): OS keychain copy of an identity (P3 PR 5b) (#13) (7시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: render the showcase bar config (18시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: feat(submodule): capture sandbox gitlinks, share keeps, and --gitlink-ff (53분 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: feat(kinetic): add gitlink absorb, ancestry helpers, and FF merge policy (53분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(docs): run the examples check only where the bundle has nokogiri (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: refactor(stubs): read git's file names in their own module (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(docs): every docs parser takes an unquoted last_modified_at (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): envrc-literal and devcontainer-json dialects (P4 PR 3) (#15) (7시간 전)
+- <a href="https://github.com/modootoday/datalab-extension-autopilot">datalab-extension-autopilot</a>: docs: route conduct reports to support@modoo.today (#9) (8시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): compose, compose-raw, direnv-dotenv and systemd dialects (P4 PR 2) (#14) (10시간 전)
 
 </details>
 
