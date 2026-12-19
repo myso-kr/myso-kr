@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 03:01 KST. 1) pmcp: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (1분 전). 2) pmcp: feat(tui): raise session and group memory ceilings for monorepo tooling (1분 전). 3) pmcp: feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks (54분 전). 4) arks: feat(mcp): enforce policy/leases, error codes, and 8 Kinetic tools (12시간 전). 5) arks: feat(cli): add policy/confinement error codes and effects parity (12시간 전). 6) jekyll-theme-modootoday: test(docs): run the examples check only where the bundle has nokogiri (16시간 전). 7) jekyll-theme-modootoday: refactor(stubs): read git's file names in their own module (16시간 전). 8) jekyll-theme-modootoday: fix(docs): every docs parser takes an unquoted last_modified_at (16시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 09:01 KST. 1) envs: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (1시간 전). 2) envs: feat(ingest): expansion stages (P4 PR 4) (#16) (2시간 전). 3) marketplace: fix(paid-media): remove free-tier skill slug references from open skill metadata (#27) (2시간 전). 4) marketplace: feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26) (2시간 전). 5) arks: docs(release): sync v2.2.5 changelog ledger to main (3시간 전). 6) pmcp: chore: release pmcp 0.50.0 (5시간 전). 7) pmcp: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (6시간 전). 8) pmcp: feat(tui): raise session and group memory ceilings for monorepo tooling (6시간 전).",
   "activity_items": [
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "envs",
+      "url": "https://github.com/modootoday/envs",
+      "msg": "feat(ingest): expansion stages (P4 PR 4) (#16)",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "fix(paid-media): remove free-tier skill slug references from open skill metadata (#27)",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26)",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "arks",
+      "url": "https://github.com/modootoday/arks",
+      "msg": "docs(release): sync v2.2.5 changelog ledger to main",
+      "when": "3시간 전"
+    },
+    {
+      "repo": "pmcp",
+      "url": "https://github.com/modootoday/pmcp",
+      "msg": "chore: release pmcp 0.50.0",
+      "when": "5시간 전"
+    },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn",
-      "when": "1분 전"
+      "when": "6시간 전"
     },
     {
       "repo": "pmcp",
       "url": "https://github.com/modootoday/pmcp",
       "msg": "feat(tui): raise session and group memory ceilings for monorepo tooling",
-      "when": "1분 전"
-    },
-    {
-      "repo": "pmcp",
-      "url": "https://github.com/modootoday/pmcp",
-      "msg": "feat(git): guard REBASE_HEAD, mkdir nested link_from_main, and multi-glob desks",
-      "when": "54분 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "feat(mcp): enforce policy/leases, error codes, and 8 Kinetic tools",
-      "when": "12시간 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "feat(cli): add policy/confinement error codes and effects parity",
-      "when": "12시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "test(docs): run the examples check only where the bundle has nokogiri",
-      "when": "16시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "refactor(stubs): read git's file names in their own module",
-      "when": "16시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(docs): every docs parser takes an unquoted last_modified_at",
-      "when": "16시간 전"
+      "when": "6시간 전"
     }
   ],
-  "activity_stamp": "2026-12-19 03:01 KST",
+  "activity_stamp": "2026-12-19 09:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
