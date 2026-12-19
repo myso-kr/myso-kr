@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 09:01 KST. 1) envs: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (1시간 전). 2) envs: feat(ingest): expansion stages (P4 PR 4) (#16) (2시간 전). 3) marketplace: fix(paid-media): remove free-tier skill slug references from open skill metadata (#27) (2시간 전). 4) marketplace: feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26) (2시간 전). 5) arks: docs(release): sync v2.2.5 changelog ledger to main (3시간 전). 6) pmcp: chore: release pmcp 0.50.0 (5시간 전). 7) pmcp: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (6시간 전). 8) pmcp: feat(tui): raise session and group memory ceilings for monorepo tooling (6시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 15:01 KST. 1) marketplace: feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28) (3시간 전). 2) envs: ci(layouts): differential checks against pinned references (P4 PR 6a) (#17) (3시간 전). 3) arks: fix(kinetic): harden concurrent git gc and empty commit subjects (3시간 전). 4) jekyll-theme-modootoday: docs: update roadmap and upgrade guide for 1.13 and refresh layout previews (4시간 전). 5) jekyll-theme-modootoday: docs(spec): record WP0 rechecks and 1.13 audit resolution (4시간 전). 6) jekyll-theme-modootoday: chore(docs): stamp last_modified_at for roadmap and upgrade guides (4시간 전). 7) envs: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (7시간 전). 8) envs: feat(ingest): expansion stages (P4 PR 4) (#16) (8시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-19 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-19 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): expansion stages (P4 PR 4) (#16) (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(paid-media): remove free-tier skill slug references from open skill metadata (#27) (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(plugins): add Wave 12A paid-media and audiobook-narration-script-normalizer (codex 2/2) (#26) (2시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(release): sync v2.2.5 changelog ledger to main (3시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: chore: release pmcp 0.50.0 (5시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(tui): pass git common-dir and mailbox codex_writable_roots on spawn (6시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: feat(tui): raise session and group memory ceilings for monorepo tooling (6시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(wave12b): add 2 open skills (finance-ops, ux-research) with Codex verification (#28) (3시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: ci(layouts): differential checks against pinned references (P4 PR 6a) (#17) (3시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: fix(kinetic): harden concurrent git gc and empty commit subjects (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: update roadmap and upgrade guide for 1.13 and refresh layout previews (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): record WP0 rechecks and 1.13 audit resolution (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): stamp last_modified_at for roadmap and upgrade guides (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): profiles, detection and precedence cases (P4 PR 5) (#18) (7시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(ingest): expansion stages (P4 PR 4) (#16) (8시간 전)
 
 </details>
 
