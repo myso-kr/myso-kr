@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-19 21:01 KST. 1) envs: feat(lua): Luau sandbox, resource limits and script digest pinning (P5 PR 1) (#19) (57분 전). 2) jekyll-theme-modootoday-newsroom-starter: feat: add beat stories so all front-page category sections render (1시간 전). 3) jekyll-theme-modootoday-help-center-starter: fix: exclude localized 404 pages from sitemap (1시간 전). 4) jekyll-theme-modootoday-docs-starter: fix: exclude localized 404 pages from sitemap (1시간 전). 5) jekyll-theme-modootoday-course-starter: fix: uncrop handbook cover and remove duplicate start link (1시간 전). 6) jekyll-theme-modootoday-oss-starter: feat: add SoftwareApplication metadata on home page (1시간 전). 7) jekyll-theme-modootoday-saas-starter: feat: add SoftwareApplication offers on pricing page (1시간 전). 8) jekyll-theme-modootoday-marketplace-starter: feat: add SoftwareApplication schema, publisher links and source CTAs (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 03:01 KST. 1) humanymous: feat(gateway): recover CHALLENGE via Pass and upgrade Pass UX (19분 전). 2) envs: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (1시간 전). 3) envs: feat(cli): load, export, push, and status commands with push-ledger drift (P6 PR 3) (#24) (1시간 전). 4) jekyll-theme-modootoday: test(seo): update expectations for data-nosnippet spans and author @id (1시간 전). 5) jekyll-theme-modootoday: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (1시간 전). 6) envs: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (2시간 전). 7) pmcp: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (2시간 전). 8) jekyll-theme-modootoday: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-19 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-20 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(lua): Luau sandbox, resource limits and script digest pinning (P5 PR 1) (#19) (57분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: feat: add beat stories so all front-page category sections render (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: fix: exclude localized 404 pages from sitemap (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: fix: exclude localized 404 pages from sitemap (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: fix: uncrop handbook cover and remove duplicate start link (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: feat: add SoftwareApplication metadata on home page (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: feat: add SoftwareApplication offers on pricing page (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: add SoftwareApplication schema, publisher links and source CTAs (1시간 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(gateway): recover CHALLENGE via Pass and upgrade Pass UX (19분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): load, export, push, and status commands with push-ledger drift (P6 PR 3) (#24) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(seo): update expectations for data-nosnippet spans and author @id (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(seo): emit author ProfilePage mainEntity, data-nosnippet, and site robots image_preview (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): grant, revoke, rotate, backup, restore, and identity pubkey commands (P6 PR 2) (#23) (2시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): tighten 1.14 ADRs to latest-standard-only scope (2시간 전)
 
 </details>
 
