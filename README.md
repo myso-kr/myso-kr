@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 21:01 KST. 1) jekyll-theme-modootoday: chore(release): 1.14.0 (2시간 전). 2) jekyll-theme-modootoday: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (4시간 전). 3) jekyll-theme-modootoday: fix(marketplace): escape backslashes in CLI markdown help (6시간 전). 4) jekyll-theme-modootoday-newsroom-starter: feat: add beat stories so all front-page category sections render (1일 전). 5) jekyll-theme-modootoday-oss-starter: feat: add SoftwareApplication metadata on home page (1일 전). 6) jekyll-theme-modootoday-saas-starter: feat: add SoftwareApplication offers on pricing page (1일 전). 7) jekyll-theme-modootoday-podcast-starter: feat: add podcast RSS feed and episode enclosure sizes (1일 전). 8) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (3일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 03:01 KST. 1) jekyll-theme-modootoday-marketplace-starter: feat: adopt Static Agent Marketplace 0.1.0-draft (40분 전). 2) jekyll-theme-modootoday-course-starter: feat: add section-scoped llms-lessons.txt and llms-handbook.txt shards (40분 전). 3) jekyll-theme-modootoday-help-center-starter: feat: add section-scoped llms-articles.txt and llms-reference.txt shards (40분 전). 4) jekyll-theme-modootoday-docs-starter: feat: add section-scoped llms-guide.txt and llms-reference.txt shards (40분 전). 5) jekyll-theme-modootoday-newsroom-starter: feat: enable max-image-preview large in robots meta (40분 전). 6) jekyll-theme-modootoday-blog-starter: feat: enable max-image-preview large in robots meta (40분 전). 7) jekyll-theme-modootoday: chore(release): 1.14.0 (8시간 전). 8) jekyll-theme-modootoday: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (10시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-20 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-21 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.14.0 (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(marketplace): escape backslashes in CLI markdown help (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: feat: add beat stories so all front-page category sections render (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: feat: add SoftwareApplication metadata on home page (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: feat: add SoftwareApplication offers on pricing page (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: feat: add podcast RSS feed and episode enclosure sizes (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore: render the showcase bar config (3일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: adopt Static Agent Marketplace 0.1.0-draft (40분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: feat: add section-scoped llms-lessons.txt and llms-handbook.txt shards (40분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: feat: add section-scoped llms-articles.txt and llms-reference.txt shards (40분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: add section-scoped llms-guide.txt and llms-reference.txt shards (40분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: feat: enable max-image-preview large in robots meta (40분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: feat: enable max-image-preview large in robots meta (40분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.14.0 (8시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (10시간 전)
 
 </details>
 

@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 21:01 KST. 1) jekyll-theme-modootoday: chore(release): 1.14.0 (2시간 전). 2) jekyll-theme-modootoday: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (4시간 전). 3) jekyll-theme-modootoday: fix(marketplace): escape backslashes in CLI markdown help (6시간 전). 4) jekyll-theme-modootoday-newsroom-starter: feat: add beat stories so all front-page category sections render (1일 전). 5) jekyll-theme-modootoday-oss-starter: feat: add SoftwareApplication metadata on home page (1일 전). 6) jekyll-theme-modootoday-saas-starter: feat: add SoftwareApplication offers on pricing page (1일 전). 7) jekyll-theme-modootoday-podcast-starter: feat: add podcast RSS feed and episode enclosure sizes (1일 전). 8) jekyll-theme-modootoday-podcast-starter: chore: render the showcase bar config (3일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 03:01 KST. 1) jekyll-theme-modootoday-marketplace-starter: feat: adopt Static Agent Marketplace 0.1.0-draft (40분 전). 2) jekyll-theme-modootoday-course-starter: feat: add section-scoped llms-lessons.txt and llms-handbook.txt shards (40분 전). 3) jekyll-theme-modootoday-help-center-starter: feat: add section-scoped llms-articles.txt and llms-reference.txt shards (40분 전). 4) jekyll-theme-modootoday-docs-starter: feat: add section-scoped llms-guide.txt and llms-reference.txt shards (40분 전). 5) jekyll-theme-modootoday-newsroom-starter: feat: enable max-image-preview large in robots meta (40분 전). 6) jekyll-theme-modootoday-blog-starter: feat: enable max-image-preview large in robots meta (40분 전). 7) jekyll-theme-modootoday: chore(release): 1.14.0 (8시간 전). 8) jekyll-theme-modootoday: fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit (10시간 전).",
   "activity_items": [
+    {
+      "repo": "jekyll-theme-modootoday-marketplace-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
+      "msg": "feat: adopt Static Agent Marketplace 0.1.0-draft",
+      "when": "40분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-course-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-course-starter",
+      "msg": "feat: add section-scoped llms-lessons.txt and llms-handbook.txt shards",
+      "when": "40분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-help-center-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
+      "msg": "feat: add section-scoped llms-articles.txt and llms-reference.txt shards",
+      "when": "40분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-docs-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
+      "msg": "feat: add section-scoped llms-guide.txt and llms-reference.txt shards",
+      "when": "40분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-newsroom-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter",
+      "msg": "feat: enable max-image-preview large in robots meta",
+      "when": "40분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "feat: enable max-image-preview large in robots meta",
+      "when": "40분 전"
+    },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "chore(release): 1.14.0",
-      "when": "2시간 전"
+      "when": "8시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "fix(hardening): tighten marketplace symlinks, fences, ZIP checks, and WebMCP submit",
-      "when": "4시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(marketplace): escape backslashes in CLI markdown help",
-      "when": "6시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-newsroom-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter",
-      "msg": "feat: add beat stories so all front-page category sections render",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-oss-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-oss-starter",
-      "msg": "feat: add SoftwareApplication metadata on home page",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-saas-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
-      "msg": "feat: add SoftwareApplication offers on pricing page",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-podcast-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
-      "msg": "feat: add podcast RSS feed and episode enclosure sizes",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-podcast-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
-      "msg": "chore: render the showcase bar config",
-      "when": "3일 전"
+      "when": "10시간 전"
     }
   ],
-  "activity_stamp": "2026-12-20 21:01 KST",
+  "activity_stamp": "2026-12-21 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
