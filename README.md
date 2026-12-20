@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 09:01 KST. 1) jekyll-theme-modootoday: fix(i18n): restore exact twin newline and list translation_lag in config intro (0분 전). 2) jekyll-theme-modootoday: feat(seo): add opt-in layout: sitemap and translation-lag notice (0분 전). 3) jekyll-theme-modootoday: docs(changelog): update Unreleased for WP4 twin newline fix (0분 전). 4) envs: feat(server): add Hub v2 core SQLite storage, auth, and HTTP API (#27) (7분 전). 5) envs: docs(protocol): add Hub v2 normative spec, primitives, and test vectors (#26) (5시간 전). 6) humanymous: feat(core): add owner-approved v0.1.1 FP and Pass-upgrade policy (5시간 전). 7) envs: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (7시간 전). 8) pmcp: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (8시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-20 15:01 KST. 1) jekyll-theme-modootoday: fix(marketplace): escape backslashes in CLI markdown help (49분 전). 2) jekyll-theme-modootoday: fix(hardening): resolve pre-1.14.0 security, WebMCP, checker, and CLI findings (49분 전). 3) humanymous: chore(release): raise ImageBuild budget and align v0.1.3 (51분 전). 4) envs: feat(server): add internal state snapshot/hydrate endpoints and server Dockerfile (#30) (2시간 전). 5) jekyll-theme-modootoday: fix(marketplace): resolve CI, starter drift, and CodeQL findings (3시간 전). 6) envs: feat(cli): add Hub v2 sync, control-plane commands, and TrustStore pinning (#29) (4시간 전). 7) envs: feat(server): add OIDC JWKS, control-plane API, and SSRF-hardened webhooks (#28) (5시간 전). 8) pmcp: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (14시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-20 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-20 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(i18n): restore exact twin newline and list translation_lag in config intro (0분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(seo): add opt-in layout: sitemap and translation-lag notice (0분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(changelog): update Unreleased for WP4 twin newline fix (0분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add Hub v2 core SQLite storage, auth, and HTTP API (#27) (7분 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: docs(protocol): add Hub v2 normative spec, primitives, and test vectors (#26) (5시간 전)
-- <a href="https://github.com/modootoday/humanymous">humanymous</a>: feat(core): add owner-approved v0.1.1 FP and Pass-upgrade policy (5시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare 1.0.0-rc.1 packaging, Homebrew generator, and release dry-run (P6 PR 4) (#25) (7시간 전)
-- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (8시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(marketplace): escape backslashes in CLI markdown help (49분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(hardening): resolve pre-1.14.0 security, WebMCP, checker, and CLI findings (49분 전)
+- <a href="https://github.com/modootoday/humanymous">humanymous</a>: chore(release): raise ImageBuild budget and align v0.1.3 (51분 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add internal state snapshot/hydrate endpoints and server Dockerfile (#30) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(marketplace): resolve CI, starter drift, and CodeQL findings (3시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli): add Hub v2 sync, control-plane commands, and TrustStore pinning (#29) (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(server): add OIDC JWKS, control-plane API, and SSRF-hardened webhooks (#28) (5시간 전)
+- <a href="https://github.com/modootoday/pmcp">pmcp</a>: fix(search): exclude Not for clauses from indexing and penalize cited sibling slugs (#21) (14시간 전)
 
 </details>
 
