@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 09:01 KST. 1) jekyll-theme-modootoday-marketplace-starter: chore: upgrade to v1.15.0, adopt marketplace SSOT and discovery layouts (32분 전). 2) jekyll-theme-modootoday-docs-starter: feat: enable webmcp, liquid sitemap, schemamap, and schema-feed (32분 전). 3) jekyll-theme-modootoday: docs: stamp 1.15.0 release docs and source revs (1시간 전). 4) jekyll-theme-modootoday: chore(release): 1.15.0 (1시간 전). 5) jekyll-theme-modootoday: fix(records): harden list resolution, fact maps, and marketplace guard (2시간 전). 6) jekyll-theme-modootoday-marketplace-starter: feat: adopt Static Agent Marketplace 0.1.0-draft (6시간 전). 7) jekyll-theme-modootoday-help-center-starter: feat: add section-scoped llms-articles.txt and llms-reference.txt shards (6시간 전). 8) jekyll-theme-modootoday-docs-starter: feat: add section-scoped llms-guide.txt and llms-reference.txt shards (6시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 15:01 KST. 1) jekyll-theme-modootoday: fix(stage2): harden offline save, contributors, and comments (15분 전). 2) jekyll-theme-modootoday: docs: stamp Stage 2 hardening docs (15분 전). 3) jekyll-theme-modootoday: docs: stamp Stage 2 closeout docs (1시간 전). 4) envs: chore(release): prepare envs v1.1.0 (#37) (4시간 전). 5) envs: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (4시간 전). 6) jekyll-theme-modootoday-marketplace-starter: chore: upgrade to v1.15.0, adopt marketplace SSOT and discovery layouts (6시간 전). 7) jekyll-theme-modootoday-docs-starter: feat: enable webmcp, liquid sitemap, schemamap, and schema-feed (6시간 전). 8) envs: chore(release): prepare envs v1.0.0 (#35) (11시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-21 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-21 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: upgrade to v1.15.0, adopt marketplace SSOT and discovery layouts (32분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: enable webmcp, liquid sitemap, schemamap, and schema-feed (32분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.15.0 release docs and source revs (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.15.0 (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(records): harden list resolution, fact maps, and marketplace guard (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: adopt Static Agent Marketplace 0.1.0-draft (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: feat: add section-scoped llms-articles.txt and llms-reference.txt shards (6시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: add section-scoped llms-guide.txt and llms-reference.txt shards (6시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(stage2): harden offline save, contributors, and comments (15분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp Stage 2 hardening docs (15분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp Stage 2 closeout docs (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.1.0 (#37) (4시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: upgrade to v1.15.0, adopt marketplace SSOT and discovery layouts (6시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: enable webmcp, liquid sitemap, schemamap, and schema-feed (6시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.0.0 (#35) (11시간 전)
 
 </details>
 
