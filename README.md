@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-21 21:01 KST. 1) arks: test(vfs): check g59 reflink support against a direct probe (1시간 전). 2) arks: docs(ws): say Linux fallback probe files can outlive a killed probe (1시간 전). 3) jekyll-theme-modootoday-marketplace-starter: chore: update marketplace generator.version to 1.16.0 (3시간 전). 4) jekyll-theme-modootoday: docs: stamp 1.16.0 release docs (4시간 전). 5) jekyll-theme-modootoday: chore(release): 1.16.0 (4시간 전). 6) jekyll-theme-modootoday: docs: stamp Stage 2 hardening docs (6시간 전). 7) envs: chore(release): prepare envs v1.1.0 (#37) (10시간 전). 8) envs: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (10시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-22 03:01 KST. 1) envs: chore(release): prepare envs v1.2.0 (#39) (53분 전). 2) jekyll-theme-modootoday: docs(spec): canonicalize governance, modularity, standards, and build-perf specs (55분 전). 3) jekyll-theme-modootoday: feat(sections): add diff styling, J4 line-mark docs, and exclusive disclosure groups (1시간 전). 4) jekyll-theme-modootoday: docs: stamp guides for diff styling and exclusive groups (1시간 전). 5) arks: docs(spec): settle the PR review items of the materialized views ADR (1시간 전). 6) arks: docs(spec): list view as a Design Kinetic verb (1시간 전). 7) envs: feat(broker): add GitHub Actions OIDC broker-v1 client and Mode 2 CLI support (#38) (2시간 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: update marketplace generator.version to 1.16.0 (9시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-21 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-22 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/arks">arks</a>: test(vfs): check g59 reflink support against a direct probe (1시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(ws): say Linux fallback probe files can outlive a killed probe (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: update marketplace generator.version to 1.16.0 (3시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.16.0 release docs (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.16.0 (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp Stage 2 hardening docs (6시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.1.0 (#37) (10시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: feat(cli,wasm): add envs mcp plan CLI and WASM crypto/batch helpers (#36) (10시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.2.0 (#39) (53분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): canonicalize governance, modularity, standards, and build-perf specs (55분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(sections): add diff styling, J4 line-mark docs, and exclusive disclosure groups (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp guides for diff styling and exclusive groups (1시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): settle the PR review items of the materialized views ADR (1시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): list view as a Design Kinetic verb (1시간 전)
+- <a href="https://github.com/modootoday/envs">envs</a>: feat(broker): add GitHub Actions OIDC broker-v1 client and Mode 2 CLI support (#38) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: update marketplace generator.version to 1.16.0 (9시간 전)
 
 </details>
 
