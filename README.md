@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-22 21:01 KST. 1) envs: ci(release): retry transient ghcr.io docker push errors (#46) (1시간 전). 2) envs: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (2시간 전). 3) jekyll-theme-modootoday: docs: stamp 1.19.0 release pages and source_revs (2시간 전). 4) jekyll-theme-modootoday: chore(release): 1.19.0 (2시간 전). 5) jekyll-theme-modootoday: fix(a11y): expand breadcrumb and post-title targets to 24px and update icon test (3시간 전). 6) jekyll-theme-modootoday-marketplace-starter: chore: update marketplace generator.version to 1.18.0 (4시간 전). 7) envs: chore(release): prepare envs v1.4.0 (#44) (5시간 전). 8) arks: docs(verify): cite the split serve modules in stress findings (5시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-23 03:01 KST. 1) arks: docs(spec): say how a failing test of git may be used (3시간 전). 2) arks: docs(spec): say what arks code may be written from (3시간 전). 3) jekyll-theme-modootoday-marketplace-starter: chore: update marketplace generator.version to 1.19.0 (4시간 전). 4) jekyll-theme-modootoday: docs: stamp 1.19.0 release pages and source_revs (8시간 전). 5) jekyll-theme-modootoday: chore(release): 1.19.0 (8시간 전). 6) jekyll-theme-modootoday: fix(a11y): expand breadcrumb and post-title targets to 24px and update icon test (9시간 전). 7) jekyll-theme-modootoday-marketplace-starter: chore: update marketplace generator.version to 1.18.0 (10시간 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: theme v1.18.0 (11시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-22 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-23 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/envs">envs</a>: ci(release): retry transient ghcr.io docker push errors (#46) (1시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: fix(cli): distinguish unknown_issued_version in broker rotation-status (v1.4.1) (#45) (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.19.0 release pages and source_revs (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.19.0 (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(a11y): expand breadcrumb and post-title targets to 24px and update icon test (3시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: update marketplace generator.version to 1.18.0 (4시간 전)
-- <a href="https://github.com/modootoday/envs">envs</a>: chore(release): prepare envs v1.4.0 (#44) (5시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(verify): cite the split serve modules in stress findings (5시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): say how a failing test of git may be used (3시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): say what arks code may be written from (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: update marketplace generator.version to 1.19.0 (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs: stamp 1.19.0 release pages and source_revs (8시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 1.19.0 (8시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(a11y): expand breadcrumb and post-title targets to 24px and update icon test (9시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: update marketplace generator.version to 1.18.0 (10시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: theme v1.18.0 (11시간 전)
 
 </details>
 
