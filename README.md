@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-23 15:01 KST. 1) jekyll-theme-modootoday: fix(print): prebuild print PDF fixture, fix CodeQL regex, and enable strict CSP on print starter (45분 전). 2) jekyll-theme-modootoday: fix(print): harden footer escaping, RTL math counter, and PDF assertions (45분 전). 3) jekyll-theme-modootoday: feat(print): add workbook and paper print extensions and print starter (45분 전). 4) jekyll-component-assistant: test: build the refused scenes with the repository's gems (53분 전). 5) jekyll-component-assistant: feat: explain a named service with a notice, and add a scene for every function in the coverage table (53분 전). 6) jekyll-component-assistant: docs(spec): settle services, the notice, the browser, pictures, voice and several agents (53분 전). 7) jekyll-theme-modootoday-marketplace-starter: chore: update marketplace generator.version to 1.20.0 (4시간 전). 8) arks: docs(spec): say how a failing test of git may be used (15시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-23 21:01 KST. 1) jekyll-component-assistant: test(embed): write the parts to play without JSON in browser code (18분 전). 2) jekyll-component-assistant: feat(measure): measure the scenes of any folder, from the release zip (18분 전). 3) jekyll-component-assistant: docs(guides): list the two new sections of the install guide (18분 전). 4) jekyll-theme-modootoday: test(audit): verify command palette on Ctrl+K when data-palette is set (43분 전). 5) jekyll-theme-modootoday: fix(print): hide doc bar in print and reserve twin-less menu height (43분 전). 6) jekyll-theme-modootoday: chore(starters): move print gitlink for workbook CLS fix (43분 전). 7) jekyll-theme-modootoday-print-starter: fix(workbook): move diagram below fold to eliminate CLS (1시간 전). 8) jekyll-theme-modootoday-oss-starter: feat: showcase versions switcher and build-time contributors (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-23 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-23 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(print): prebuild print PDF fixture, fix CodeQL regex, and enable strict CSP on print starter (45분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(print): harden footer escaping, RTL math counter, and PDF assertions (45분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: feat(print): add workbook and paper print extensions and print starter (45분 전)
-- <a href="https://github.com/modootoday/jekyll-component-assistant">jekyll-component-assistant</a>: test: build the refused scenes with the repository's gems (53분 전)
-- <a href="https://github.com/modootoday/jekyll-component-assistant">jekyll-component-assistant</a>: feat: explain a named service with a notice, and add a scene for every function in the coverage table (53분 전)
-- <a href="https://github.com/modootoday/jekyll-component-assistant">jekyll-component-assistant</a>: docs(spec): settle services, the notice, the browser, pictures, voice and several agents (53분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: update marketplace generator.version to 1.20.0 (4시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): say how a failing test of git may be used (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-component-assistant">jekyll-component-assistant</a>: test(embed): write the parts to play without JSON in browser code (18분 전)
+- <a href="https://github.com/modootoday/jekyll-component-assistant">jekyll-component-assistant</a>: feat(measure): measure the scenes of any folder, from the release zip (18분 전)
+- <a href="https://github.com/modootoday/jekyll-component-assistant">jekyll-component-assistant</a>: docs(guides): list the two new sections of the install guide (18분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(audit): verify command palette on Ctrl+K when data-palette is set (43분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(print): hide doc bar in print and reserve twin-less menu height (43분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): move print gitlink for workbook CLS fix (43분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: fix(workbook): move diagram below fold to eliminate CLS (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: feat: showcase versions switcher and build-time contributors (1시간 전)
 
 </details>
 
