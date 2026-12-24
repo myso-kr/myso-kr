@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-24 21:01 KST. 1) jekyll-theme-modootoday: fix(search): use linear tag scanner in pagefind and refresh source revs (1시간 전). 2) jekyll-theme-modootoday: docs(config): use 2.1 marker for analytics key relative to v2.0.0 tag (1시간 전). 3) jekyll-theme-modootoday: chore(config): update configuration docs last-modified stamps (1시간 전). 4) arks: docs(spec): state that arks behaves as git in every case (23시간 전). 5) jekyll-theme-modootoday-print-starter: fix(workbook): move diagram below fold to eliminate CLS (1일 전). 6) jekyll-theme-modootoday-oss-starter: feat: showcase versions switcher and build-time contributors (1일 전). 7) jekyll-theme-modootoday-marketplace-starter: feat: enable strict nested schema validation (modootoday.schema.strict) (1일 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: sync marketplace catalog for v1.21.0 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 03:01 KST. 1) jekyll-theme-modootoday: fix(css): use mt-focus-ring mixin on carousel scroll markers (1시간 전). 2) jekyll-theme-modootoday: docs(platform): refresh docs-index nav and text twins (1시간 전). 3) jekyll-theme-modootoday: chore(platform): update changelog and docs last-modified stamps (1시간 전). 4) arks: docs(spec): state that arks behaves as git in every case (1일 전). 5) jekyll-theme-modootoday-print-starter: fix(workbook): move diagram below fold to eliminate CLS (1일 전). 6) jekyll-theme-modootoday-marketplace-starter: feat: enable strict nested schema validation (modootoday.schema.strict) (1일 전). 7) jekyll-theme-modootoday-marketplace-starter: chore: sync marketplace catalog for v1.21.0 (1일 전). 8) jekyll-theme-modootoday-print-starter: chore: theme v1.21.0 (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-24 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-25 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(search): use linear tag scanner in pagefind and refresh source revs (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(config): use 2.1 marker for analytics key relative to v2.0.0 tag (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(config): update configuration docs last-modified stamps (1시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): state that arks behaves as git in every case (23시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(css): use mt-focus-ring mixin on carousel scroll markers (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(platform): refresh docs-index nav and text twins (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(platform): update changelog and docs last-modified stamps (1시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): state that arks behaves as git in every case (1일 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: fix(workbook): move diagram below fold to eliminate CLS (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: feat: showcase versions switcher and build-time contributors (1일 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: enable strict nested schema validation (modootoday.schema.strict) (1일 전)
 - <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore: sync marketplace catalog for v1.21.0 (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: chore: theme v1.21.0 (1일 전)
 
 </details>
 
