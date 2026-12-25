@@ -1,23 +1,23 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 09:01 KST. 1) jekyll-theme-modootoday: fix(css): use mt-focus-ring mixin on carousel scroll markers (7시간 전). 2) jekyll-theme-modootoday: docs(platform): refresh docs-index nav and text twins (7시간 전). 3) jekyll-theme-modootoday: chore(platform): update changelog and docs last-modified stamps (7시간 전). 4) arks: docs(spec): state that arks behaves as git in every case (1일 전). 5) jekyll-theme-modootoday-print-starter: fix(workbook): move diagram below fold to eliminate CLS (1일 전). 6) jekyll-theme-modootoday-print-starter: chore: theme v1.21.0 (1일 전). 7) jekyll-theme-modootoday-podcast-starter: chore: theme v1.18.0 (2일 전). 8) jekyll-theme-modootoday-conference-starter: chore: theme v1.18.0 (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-25 15:01 KST. 1) jekyll-theme-modootoday: chore(release): 2.5.0 (2시간 전). 2) jekyll-theme-modootoday: fix(platform): resolve Batch C verifier P2 polish notes (2시간 전). 3) jekyll-theme-modootoday: fix(platform): clear CodeQL marimo alert and align Batch C test assertions (2시간 전). 4) arks: docs(spec): state that arks behaves as git in every case (1일 전). 5) jekyll-theme-modootoday-print-starter: fix(workbook): move diagram below fold to eliminate CLS (1일 전). 6) jekyll-theme-modootoday-oss-starter: feat: showcase versions switcher and build-time contributors (1일 전). 7) jekyll-theme-modootoday-marketplace-starter: feat: enable strict nested schema validation (modootoday.schema.strict) (1일 전). 8) jekyll-theme-modootoday-marketplace-starter: chore: sync marketplace catalog for v1.21.0 (1일 전).",
   "activity_items": [
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(css): use mt-focus-ring mixin on carousel scroll markers",
-      "when": "7시간 전"
+      "msg": "chore(release): 2.5.0",
+      "when": "2시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(platform): refresh docs-index nav and text twins",
-      "when": "7시간 전"
+      "msg": "fix(platform): resolve Batch C verifier P2 polish notes",
+      "when": "2시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(platform): update changelog and docs last-modified stamps",
-      "when": "7시간 전"
+      "msg": "fix(platform): clear CodeQL marimo alert and align Batch C test assertions",
+      "when": "2시간 전"
     },
     {
       "repo": "arks",
@@ -32,25 +32,25 @@
       "when": "1일 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-print-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-print-starter",
-      "msg": "chore: theme v1.21.0",
+      "repo": "jekyll-theme-modootoday-oss-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-oss-starter",
+      "msg": "feat: showcase versions switcher and build-time contributors",
       "when": "1일 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-podcast-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
-      "msg": "chore: theme v1.18.0",
-      "when": "2일 전"
+      "repo": "jekyll-theme-modootoday-marketplace-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
+      "msg": "feat: enable strict nested schema validation (modootoday.schema.strict)",
+      "when": "1일 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-conference-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-conference-starter",
-      "msg": "chore: theme v1.18.0",
-      "when": "2일 전"
+      "repo": "jekyll-theme-modootoday-marketplace-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
+      "msg": "chore: sync marketplace catalog for v1.21.0",
+      "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-25 09:01 KST",
+  "activity_stamp": "2026-12-25 15:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
