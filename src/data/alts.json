@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-26 21:01 KST. 1) jekyll-theme-modootoday: fix(native): escape Windows paths in audit_test and add cross-OS Rust CI (4분 전). 2) jekyll-theme-modootoday: docs(changelog): refresh Unreleased section for 2.11.2 fix (4분 전). 3) jekyll-theme-modootoday: docs: refresh changelog last_modified_at for 2.11.1 (47분 전). 4) jekyll-theme-modootoday-help-center-starter: feat: enable backlinks, backlinks_graph, and link_preview (4시간 전). 5) jekyll-theme-modootoday-docs-starter: feat: add api-catalog, agent-card, SEP-1649 mcp server-card, and link_preview (4시간 전). 6) jekyll-theme-modootoday-docs-starter: chore: theme v2.8.1 (include hidden files on Pages) (13시간 전). 7) jekyll-theme-modootoday-docs-starter: feat: add Open in AI links and MCP server card (14시간 전). 8) arks: docs(spec): state that arks behaves as git in every case (2일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-27 03:01 KST. 1) jekyll-theme-modootoday-blog-starter: feat: adopt doc_reading_time and content_signal in robots.txt (20분 전). 2) jekyll-theme-modootoday-oss-starter: feat: adopt hybrid search and RFC 9116 security.txt (20분 전). 3) jekyll-theme-modootoday-docs-starter: feat: adopt hybrid search, code_run, doc_reading_time, security.txt, tdmrep, and content_signal (21분 전). 4) jekyll-theme-modootoday: fix(release): upload only release files in publish-release (24분 전). 5) jekyll-theme-modootoday: docs: refresh release index, source_revs, and last_modified_at for 2.11.2 (5시간 전). 6) jekyll-theme-modootoday: docs: refresh changelog last_modified_at for 2.11.2 (5시간 전). 7) jekyll-theme-modootoday-docs-starter: feat: add api-catalog, agent-card, SEP-1649 mcp server-card, and link_preview (10시간 전). 8) jekyll-theme-modootoday-docs-starter: chore: theme v2.8.1 (include hidden files on Pages) (19시간 전).",
   "activity_items": [
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(native): escape Windows paths in audit_test and add cross-OS Rust CI",
-      "when": "4분 전"
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "feat: adopt doc_reading_time and content_signal in robots.txt",
+      "when": "20분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-oss-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-oss-starter",
+      "msg": "feat: adopt hybrid search and RFC 9116 security.txt",
+      "when": "20분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-docs-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
+      "msg": "feat: adopt hybrid search, code_run, doc_reading_time, security.txt, tdmrep, and content_signal",
+      "when": "21분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(changelog): refresh Unreleased section for 2.11.2 fix",
-      "when": "4분 전"
+      "msg": "fix(release): upload only release files in publish-release",
+      "when": "24분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs: refresh changelog last_modified_at for 2.11.1",
-      "when": "47분 전"
+      "msg": "docs: refresh release index, source_revs, and last_modified_at for 2.11.2",
+      "when": "5시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-help-center-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
-      "msg": "feat: enable backlinks, backlinks_graph, and link_preview",
-      "when": "4시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs: refresh changelog last_modified_at for 2.11.2",
+      "when": "5시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-docs-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
       "msg": "feat: add api-catalog, agent-card, SEP-1649 mcp server-card, and link_preview",
-      "when": "4시간 전"
+      "when": "10시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday-docs-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
       "msg": "chore: theme v2.8.1 (include hidden files on Pages)",
-      "when": "13시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-docs-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "feat: add Open in AI links and MCP server card",
-      "when": "14시간 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "docs(spec): state that arks behaves as git in every case",
-      "when": "2일 전"
+      "when": "19시간 전"
     }
   ],
-  "activity_stamp": "2026-12-26 21:01 KST",
+  "activity_stamp": "2026-12-27 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
