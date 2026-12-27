@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-27 21:01 KST. 1) jekyll-theme-modootoday: chore(release): 2.13.0 (38분 전). 2) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (38분 전). 3) jekyll-theme-modootoday: chore(ci): ignore skill version/digest during gem vs remote diff (38분 전). 4) antigravity-lazy-hub: feat(rc12): symmetric agy-lazy plugin CLI and read-only SessionStart drift hook (#47) (1시간 전). 5) jekyll-theme-modootoday-landing-starter: chore: normalize security.txt expiry within 366 days (1시간 전). 6) antigravity-lazy-hub: fix(rc11): final pre-GA hardening across discovery, adapter, router, cli, HMR, and installers (#46) (2시간 전). 7) antigravity-lazy-hub: feat(rc10): plugin rule demotion to model_decision and verified sub-plugin MCP proxying (#45) (4시간 전). 8) jekyll-theme-modootoday-help-center-starter: fix(getting-started): move support workflow diagram below fold to eliminate CLS (5시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-28 03:01 KST. 1) jekyll-theme-modootoday: chore(starters): bump starter gitlinks to v2.13.0 (3시간 전). 2) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (6시간 전). 3) jekyll-theme-modootoday: chore(ci): ignore skill version/digest during gem vs remote diff (6시간 전). 4) jekyll-theme-modootoday-course-starter: fix(course): move curriculum map diagram below fold to eliminate CLS (12시간 전). 5) jekyll-theme-modootoday-company-starter: fix(press): replace raw HTML figure with Markdown image and cap security.txt expiry (15시간 전). 6) jekyll-theme-modootoday-company-starter: feat(aaa): promote company starter to AAA standard (v2.12.0) (15시간 전). 7) jekyll-theme-modootoday-conference-starter: fix(aaa): remove Liquid and IAL from Markdown bodies and align security.txt expiry (15시간 전). 8) jekyll-theme-modootoday-conference-starter: feat(aaa): promote conference starter to AAA standard (v2.12.0) (15시간 전).",
   "activity_items": [
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 2.13.0",
-      "when": "38분 전"
+      "msg": "chore(starters): bump starter gitlinks to v2.13.0",
+      "when": "3시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "chore(docs): refresh release last_modified_at and source_revs stamps",
-      "when": "38분 전"
+      "when": "6시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
       "msg": "chore(ci): ignore skill version/digest during gem vs remote diff",
-      "when": "38분 전"
+      "when": "6시간 전"
     },
     {
-      "repo": "antigravity-lazy-hub",
-      "url": "https://github.com/modootoday/antigravity-lazy-hub",
-      "msg": "feat(rc12): symmetric agy-lazy plugin CLI and read-only SessionStart drift hook (#47)",
-      "when": "1시간 전"
+      "repo": "jekyll-theme-modootoday-course-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-course-starter",
+      "msg": "fix(course): move curriculum map diagram below fold to eliminate CLS",
+      "when": "12시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-landing-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
-      "msg": "chore: normalize security.txt expiry within 366 days",
-      "when": "1시간 전"
+      "repo": "jekyll-theme-modootoday-company-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-company-starter",
+      "msg": "fix(press): replace raw HTML figure with Markdown image and cap security.txt expiry",
+      "when": "15시간 전"
     },
     {
-      "repo": "antigravity-lazy-hub",
-      "url": "https://github.com/modootoday/antigravity-lazy-hub",
-      "msg": "fix(rc11): final pre-GA hardening across discovery, adapter, router, cli, HMR, and installers (#46)",
-      "when": "2시간 전"
+      "repo": "jekyll-theme-modootoday-company-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-company-starter",
+      "msg": "feat(aaa): promote company starter to AAA standard (v2.12.0)",
+      "when": "15시간 전"
     },
     {
-      "repo": "antigravity-lazy-hub",
-      "url": "https://github.com/modootoday/antigravity-lazy-hub",
-      "msg": "feat(rc10): plugin rule demotion to model_decision and verified sub-plugin MCP proxying (#45)",
-      "when": "4시간 전"
+      "repo": "jekyll-theme-modootoday-conference-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-conference-starter",
+      "msg": "fix(aaa): remove Liquid and IAL from Markdown bodies and align security.txt expiry",
+      "when": "15시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-help-center-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
-      "msg": "fix(getting-started): move support workflow diagram below fold to eliminate CLS",
-      "when": "5시간 전"
+      "repo": "jekyll-theme-modootoday-conference-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-conference-starter",
+      "msg": "feat(aaa): promote conference starter to AAA standard (v2.12.0)",
+      "when": "15시간 전"
     }
   ],
-  "activity_stamp": "2026-12-27 21:01 KST",
+  "activity_stamp": "2026-12-28 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
