@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-28 21:01 KST. 1) antigravity-lazy-hub: release: promote v1.1.0-rc.1 to v1.1.0 (#63) (1시간 전). 2) antigravity-lazy-hub: feat(release): prepare v1.1.0-rc.1 supply-chain SBOM, cross-platform CI, and parity (#62) (2시간 전). 3) antigravity-lazy-hub: fix(release): v1.0.1 security and stability hardening patch (#61) (3시간 전). 4) jekyll-theme-modootoday: chore(starters): sync 14 starter gitlinks to v2.14.1 (7시간 전). 5) jekyll-theme-modootoday-print-starter: feat: add inline static MathML example on v2.14.1 (7시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: re-enable collapsible filetree on v2.14.1 (7시간 전). 7) jekyll-theme-modootoday: chore(release): 2.14.1 (8시간 전). 8) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (8시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 03:01 KST. 1) antigravity-lazy-hub: fix: replace Expand-Archive and Get-FileHash with .NET APIs (v1.1.1) (#64) (5시간 전). 2) antigravity-lazy-hub: release: promote v1.1.0-rc.1 to v1.1.0 (#63) (7시간 전). 3) antigravity-lazy-hub: feat(release): prepare v1.1.0-rc.1 supply-chain SBOM, cross-platform CI, and parity (#62) (8시간 전). 4) jekyll-theme-modootoday: chore(starters): sync 14 starter gitlinks to v2.14.1 (13시간 전). 5) jekyll-theme-modootoday-print-starter: feat: add inline static MathML example on v2.14.1 (13시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: re-enable collapsible filetree on v2.14.1 (13시간 전). 7) jekyll-theme-modootoday: chore(release): 2.14.1 (14시간 전). 8) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (14시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-28 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-29 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: release: promote v1.1.0-rc.1 to v1.1.0 (#63) (1시간 전)
-- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: feat(release): prepare v1.1.0-rc.1 supply-chain SBOM, cross-platform CI, and parity (#62) (2시간 전)
-- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix(release): v1.0.1 security and stability hardening patch (#61) (3시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): sync 14 starter gitlinks to v2.14.1 (7시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: feat: add inline static MathML example on v2.14.1 (7시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: re-enable collapsible filetree on v2.14.1 (7시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.14.1 (8시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release last_modified_at and source_revs stamps (8시간 전)
+- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix: replace Expand-Archive and Get-FileHash with .NET APIs (v1.1.1) (#64) (5시간 전)
+- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: release: promote v1.1.0-rc.1 to v1.1.0 (#63) (7시간 전)
+- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: feat(release): prepare v1.1.0-rc.1 supply-chain SBOM, cross-platform CI, and parity (#62) (8시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): sync 14 starter gitlinks to v2.14.1 (13시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: feat: add inline static MathML example on v2.14.1 (13시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: re-enable collapsible filetree on v2.14.1 (13시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.14.1 (14시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release last_modified_at and source_revs stamps (14시간 전)
 
 </details>
 
