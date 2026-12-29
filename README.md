@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 15:01 KST. 1) jekyll-theme-modootoday-docs-starter: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (7시간 전). 2) jekyll-theme-modootoday-docs-starter: chore: refresh search-vec.json for annotated configuration snippet (7시간 전). 3) arks: docs(spec): check waiting packages together on one train (9시간 전). 4) jekyll-theme-modootoday-print-starter: feat: add inline static MathML example on v2.14.1 (1일 전). 5) jekyll-theme-modootoday-docs-starter: feat: re-enable collapsible filetree on v2.14.1 (1일 전). 6) jekyll-theme-modootoday-saas-starter: feat: dogfood v2.14.0 image dims and compact css (1일 전). 7) jekyll-theme-modootoday-landing-starter: feat: dogfood v2.14.0 image dims and compact css (1일 전). 8) jekyll-theme-modootoday-landing-starter: chore: normalize security.txt expiry within 366 days (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 21:01 KST. 1) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (1시간 전). 2) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (1시간 전). 3) .github: ci: support optional runner-label input for private repository-scan callers (#2) (1시간 전). 4) jekyll-theme-modootoday: chore(examples): sync 14 starter gitlinks for v2.16.0 (1시간 전). 5) jekyll-theme-modootoday-marketplace-starter: feat: add static mcp-apps.json manifest for catalog preview (4시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: adopt v2.16 code DX, speculation rules, bot-auth, and deterministic SVG fonts (4시간 전). 7) jekyll-theme-modootoday: chore(release): 2.16.0 (7시간 전). 8) jekyll-theme-modootoday: chore(docs): refresh last_modified_at and source_revs stamps (7시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-29 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-29 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (7시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: chore: refresh search-vec.json for annotated configuration snippet (7시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): check waiting packages together on one train (9시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: feat: add inline static MathML example on v2.14.1 (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: re-enable collapsible filetree on v2.14.1 (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: feat: dogfood v2.14.0 image dims and compact css (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: feat: dogfood v2.14.0 image dims and compact css (1일 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: chore: normalize security.txt expiry within 366 days (1일 전)
+- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (1시간 전)
+- <a href="https://github.com/modootoday/.github">.github</a>: ci: support optional runner-label input for private repository-scan callers (#2) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(examples): sync 14 starter gitlinks for v2.16.0 (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: feat: add static mcp-apps.json manifest for catalog preview (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: adopt v2.16 code DX, speculation rules, bot-auth, and deterministic SVG fonts (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.16.0 (7시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh last_modified_at and source_revs stamps (7시간 전)
 
 </details>
 

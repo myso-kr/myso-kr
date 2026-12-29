@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 15:01 KST. 1) jekyll-theme-modootoday-docs-starter: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (7시간 전). 2) jekyll-theme-modootoday-docs-starter: chore: refresh search-vec.json for annotated configuration snippet (7시간 전). 3) arks: docs(spec): check waiting packages together on one train (9시간 전). 4) jekyll-theme-modootoday-print-starter: feat: add inline static MathML example on v2.14.1 (1일 전). 5) jekyll-theme-modootoday-docs-starter: feat: re-enable collapsible filetree on v2.14.1 (1일 전). 6) jekyll-theme-modootoday-saas-starter: feat: dogfood v2.14.0 image dims and compact css (1일 전). 7) jekyll-theme-modootoday-landing-starter: feat: dogfood v2.14.0 image dims and compact css (1일 전). 8) jekyll-theme-modootoday-landing-starter: chore: normalize security.txt expiry within 366 days (1일 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 21:01 KST. 1) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (1시간 전). 2) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (1시간 전). 3) .github: ci: support optional runner-label input for private repository-scan callers (#2) (1시간 전). 4) jekyll-theme-modootoday: chore(examples): sync 14 starter gitlinks for v2.16.0 (1시간 전). 5) jekyll-theme-modootoday-marketplace-starter: feat: add static mcp-apps.json manifest for catalog preview (4시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: adopt v2.16 code DX, speculation rules, bot-auth, and deterministic SVG fonts (4시간 전). 7) jekyll-theme-modootoday: chore(release): 2.16.0 (7시간 전). 8) jekyll-theme-modootoday: chore(docs): refresh last_modified_at and source_revs stamps (7시간 전).",
   "activity_items": [
     {
+      "repo": "antigravity-lazy-hub",
+      "url": "https://github.com/modootoday/antigravity-lazy-hub",
+      "msg": "fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": ".github",
+      "url": "https://github.com/modootoday/.github",
+      "msg": "ci: support optional runner-label input for private repository-scan callers (#2)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(examples): sync 14 starter gitlinks for v2.16.0",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-marketplace-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
+      "msg": "feat: add static mcp-apps.json manifest for catalog preview",
+      "when": "4시간 전"
+    },
+    {
       "repo": "jekyll-theme-modootoday-docs-starter",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0)",
+      "msg": "feat: adopt v2.16 code DX, speculation rules, bot-auth, and deterministic SVG fonts",
+      "when": "4시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(release): 2.16.0",
       "when": "7시간 전"
     },
     {
-      "repo": "jekyll-theme-modootoday-docs-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "chore: refresh search-vec.json for annotated configuration snippet",
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(docs): refresh last_modified_at and source_revs stamps",
       "when": "7시간 전"
-    },
-    {
-      "repo": "arks",
-      "url": "https://github.com/modootoday/arks",
-      "msg": "docs(spec): check waiting packages together on one train",
-      "when": "9시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-print-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-print-starter",
-      "msg": "feat: add inline static MathML example on v2.14.1",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-docs-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "feat: re-enable collapsible filetree on v2.14.1",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-saas-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-saas-starter",
-      "msg": "feat: dogfood v2.14.0 image dims and compact css",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-landing-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
-      "msg": "feat: dogfood v2.14.0 image dims and compact css",
-      "when": "1일 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-landing-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-landing-starter",
-      "msg": "chore: normalize security.txt expiry within 366 days",
-      "when": "1일 전"
     }
   ],
-  "activity_stamp": "2026-12-29 15:01 KST",
+  "activity_stamp": "2026-12-29 21:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
