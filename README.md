@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 09:01 KST. 1) jekyll-theme-modootoday: chore(starters): sync 14 starter gitlinks to v2.15.0 (29분 전). 2) jekyll-theme-modootoday-docs-starter: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (1시간 전). 3) jekyll-theme-modootoday-docs-starter: chore: refresh search-vec.json for annotated configuration snippet (1시간 전). 4) antigravity-lazy-hub: fix: resolve all 53 findings from v1.1.1 4-track audit (v1.1.2) (#65) (1시간 전). 5) jekyll-theme-modootoday-blog-starter: feat: adopt Bluesky click-to-load comments and shortlinks (v2.15.0) (1시간 전). 6) jekyll-theme-modootoday: chore(release): 2.15.0 (2시간 전). 7) jekyll-theme-modootoday: chore(docs): refresh release last_modified_at and source_revs stamps (2시간 전). 8) arks: docs(spec): check waiting packages together on one train (3시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-29 15:01 KST. 1) jekyll-theme-modootoday-docs-starter: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (7시간 전). 2) jekyll-theme-modootoday-docs-starter: chore: refresh search-vec.json for annotated configuration snippet (7시간 전). 3) arks: docs(spec): check waiting packages together on one train (9시간 전). 4) jekyll-theme-modootoday-print-starter: feat: add inline static MathML example on v2.14.1 (1일 전). 5) jekyll-theme-modootoday-docs-starter: feat: re-enable collapsible filetree on v2.14.1 (1일 전). 6) jekyll-theme-modootoday-saas-starter: feat: dogfood v2.14.0 image dims and compact css (1일 전). 7) jekyll-theme-modootoday-landing-starter: feat: dogfood v2.14.0 image dims and compact css (1일 전). 8) jekyll-theme-modootoday-landing-starter: chore: normalize security.txt expiry within 366 days (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-29 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-29 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): sync 14 starter gitlinks to v2.15.0 (29분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: chore: refresh search-vec.json for annotated configuration snippet (1시간 전)
-- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix: resolve all 53 findings from v1.1.1 4-track audit (v1.1.2) (#65) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: feat: adopt Bluesky click-to-load comments and shortlinks (v2.15.0) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.15.0 (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release last_modified_at and source_revs stamps (2시간 전)
-- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): check waiting packages together on one train (3시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: adopt code annotations, A2A v1.0 supportedInterfaces, and shortlinks (v2.15.0) (7시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: chore: refresh search-vec.json for annotated configuration snippet (7시간 전)
+- <a href="https://github.com/modootoday/arks">arks</a>: docs(spec): check waiting packages together on one train (9시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-print-starter">jekyll-theme-modootoday-print-starter</a>: feat: add inline static MathML example on v2.14.1 (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: re-enable collapsible filetree on v2.14.1 (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-saas-starter">jekyll-theme-modootoday-saas-starter</a>: feat: dogfood v2.14.0 image dims and compact css (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: feat: dogfood v2.14.0 image dims and compact css (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-landing-starter">jekyll-theme-modootoday-landing-starter</a>: chore: normalize security.txt expiry within 366 days (1일 전)
 
 </details>
 
