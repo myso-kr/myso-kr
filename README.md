@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 21:01 KST. 1) playpilot: feat(render,anim): stream cooked packs through a GPU cache (#70) (16분 전). 2) playpilot: feat(pp-assets,pp-cook): preserve glTF node world transforms (#68) (24분 전). 3) playpilot: feat(rhi): add dynamic C-ABI shared-library plugin loader and C11 swap proof (#69) (34분 전). 4) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 2 open plugins (#33) (54분 전). 5) marketplace: feat(marketplace): remediate and verify Batch 1 held skills on codex-cli (#32) (1시간 전). 6) jekyll-theme-modootoday: test(chrome): allow optional doc_feedback aside before page meta (2시간 전). 7) jekyll-theme-modootoday: chore(starters): update gitlinks to v2.17.0 (2시간 전). 8) jekyll-theme-modootoday-podcast-starter: chore(assets): use deterministic monospace font stack in studio-signal.svg (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 03:01 KST. 1) playpilot: docs(sot): sync PPAN v2, native-player CLI, and CI SoT (#84) (2시간 전). 2) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (2시간 전). 3) playpilot: feat(anim): cook and play glTF STEP interpolation (#82) (2시간 전). 4) playpilot: feat(editor): add windowed GPU player and standalone playpilot edit studio (#83) (2시간 전). 5) jekyll-theme-modootoday-docs-starter: feat: adopt v2.18.0 code collapse directive on configuration page (3시간 전). 6) marketplace: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (4시간 전). 7) jekyll-theme-modootoday: docs(spec): archive v2.18.0 Option B plan (4시간 전). 8) jekyll-theme-modootoday: chore(release): 2.18.0 (4시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-30 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-31 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(render,anim): stream cooked packs through a GPU cache (#70) (16분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(pp-assets,pp-cook): preserve glTF node world transforms (#68) (24분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(rhi): add dynamic C-ABI shared-library plugin loader and C11 swap proof (#69) (34분 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 2 open plugins (#33) (54분 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 1 held skills on codex-cli (#32) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(chrome): allow optional doc_feedback aside before page meta (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): update gitlinks to v2.17.0 (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore(assets): use deterministic monospace font stack in studio-signal.svg (2시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: docs(sot): sync PPAN v2, native-player CLI, and CI SoT (#84) (2시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (2시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(anim): cook and play glTF STEP interpolation (#82) (2시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(editor): add windowed GPU player and standalone playpilot edit studio (#83) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: adopt v2.18.0 code collapse directive on configuration page (3시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): archive v2.18.0 Option B plan (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.18.0 (4시간 전)
 
 </details>
 
