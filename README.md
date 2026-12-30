@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 15:01 KST. 1) playpilot: test(pp-assets): stress repeated async streaming cancellation (#47) (4분 전). 2) playpilot: docs(spec): register tools/ under crate-architecture governs list (#48) (16분 전). 3) playpilot: fix(script,sandbox): support Luau if-expressions in wasm_vm and bridge CDLOD terrain (#46) (26분 전). 4) jekyll-theme-modootoday: chore(spec): archive v2.17.0 option B plan (29분 전). 5) jekyll-theme-modootoday: chore(release): 2.17.0 (29분 전). 6) jekyll-theme-modootoday: chore(docs): stamp release doc revisions (29분 전). 7) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (19시간 전). 8) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (19시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 21:01 KST. 1) playpilot: feat(render,anim): stream cooked packs through a GPU cache (#70) (16분 전). 2) playpilot: feat(pp-assets,pp-cook): preserve glTF node world transforms (#68) (24분 전). 3) playpilot: feat(rhi): add dynamic C-ABI shared-library plugin loader and C11 swap proof (#69) (34분 전). 4) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 2 open plugins (#33) (54분 전). 5) marketplace: feat(marketplace): remediate and verify Batch 1 held skills on codex-cli (#32) (1시간 전). 6) jekyll-theme-modootoday: test(chrome): allow optional doc_feedback aside before page meta (2시간 전). 7) jekyll-theme-modootoday: chore(starters): update gitlinks to v2.17.0 (2시간 전). 8) jekyll-theme-modootoday-podcast-starter: chore(assets): use deterministic monospace font stack in studio-signal.svg (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-30 15:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-30 21:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: test(pp-assets): stress repeated async streaming cancellation (#47) (4분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: docs(spec): register tools/ under crate-architecture governs list (#48) (16분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(script,sandbox): support Luau if-expressions in wasm_vm and bridge CDLOD terrain (#46) (26분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(spec): archive v2.17.0 option B plan (29분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.17.0 (29분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): stamp release doc revisions (29분 전)
-- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (19시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (19시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(render,anim): stream cooked packs through a GPU cache (#70) (16분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(pp-assets,pp-cook): preserve glTF node world transforms (#68) (24분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(rhi): add dynamic C-ABI shared-library plugin loader and C11 swap proof (#69) (34분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 2 open plugins (#33) (54분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 1 held skills on codex-cli (#32) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: test(chrome): allow optional doc_feedback aside before page meta (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): update gitlinks to v2.17.0 (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore(assets): use deterministic monospace font stack in studio-signal.svg (2시간 전)
 
 </details>
 
