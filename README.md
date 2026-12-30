@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 09:01 KST. 1) playpilot: feat(s1): harden kernel handles/rng, add JobGraph, and scale 100k+ ECS (#27) (6분 전). 2) playpilot: fix(pp-assets): bound streaming churn and harden codec allocations (#26) (11분 전). 3) playpilot: docs(spec): codify auto-merge, branch pruning, and isolated worktrees (#25) (18분 전). 4) jekyll-theme-modootoday: fix(components): sync colocated subscribe template escaping (37분 전). 5) jekyll-theme-modootoday: chore(docs): update unreleased changelog (37분 전). 6) jekyll-theme-modootoday: chore(docs): refresh CLI last-modified stamps (37분 전). 7) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (13시간 전). 8) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (13시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 15:01 KST. 1) playpilot: test(pp-assets): stress repeated async streaming cancellation (#47) (4분 전). 2) playpilot: docs(spec): register tools/ under crate-architecture governs list (#48) (16분 전). 3) playpilot: fix(script,sandbox): support Luau if-expressions in wasm_vm and bridge CDLOD terrain (#46) (26분 전). 4) jekyll-theme-modootoday: chore(spec): archive v2.17.0 option B plan (29분 전). 5) jekyll-theme-modootoday: chore(release): 2.17.0 (29분 전). 6) jekyll-theme-modootoday: chore(docs): stamp release doc revisions (29분 전). 7) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (19시간 전). 8) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (19시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-30 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-30 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(s1): harden kernel handles/rng, add JobGraph, and scale 100k+ ECS (#27) (6분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(pp-assets): bound streaming churn and harden codec allocations (#26) (11분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: docs(spec): codify auto-merge, branch pruning, and isolated worktrees (#25) (18분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(components): sync colocated subscribe template escaping (37분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): update unreleased changelog (37분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh CLI last-modified stamps (37분 전)
-- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (13시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (13시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: test(pp-assets): stress repeated async streaming cancellation (#47) (4분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: docs(spec): register tools/ under crate-architecture governs list (#48) (16분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(script,sandbox): support Luau if-expressions in wasm_vm and bridge CDLOD terrain (#46) (26분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(spec): archive v2.17.0 option B plan (29분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.17.0 (29분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): stamp release doc revisions (29분 전)
+- <a href="https://github.com/modootoday/antigravity-lazy-hub">antigravity-lazy-hub</a>: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (19시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (19시간 전)
 
 </details>
 
