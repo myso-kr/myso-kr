@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 03:01 KST. 1) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (7시간 전). 2) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (7시간 전). 3) .github: ci: support optional runner-label input for private repository-scan callers (#2) (7시간 전). 4) jekyll-theme-modootoday: chore(examples): sync 14 starter gitlinks for v2.16.0 (7시간 전). 5) jekyll-theme-modootoday-marketplace-starter: feat: add static mcp-apps.json manifest for catalog preview (10시간 전). 6) jekyll-theme-modootoday-docs-starter: feat: adopt v2.16 code DX, speculation rules, bot-auth, and deterministic SVG fonts (10시간 전). 7) jekyll-theme-modootoday: chore(release): 2.16.0 (13시간 전). 8) jekyll-theme-modootoday: chore(docs): refresh last_modified_at and source_revs stamps (13시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-30 09:01 KST. 1) playpilot: feat(s1): harden kernel handles/rng, add JobGraph, and scale 100k+ ECS (#27) (6분 전). 2) playpilot: fix(pp-assets): bound streaming churn and harden codec allocations (#26) (11분 전). 3) playpilot: docs(spec): codify auto-merge, branch pruning, and isolated worktrees (#25) (18분 전). 4) jekyll-theme-modootoday: fix(components): sync colocated subscribe template escaping (37분 전). 5) jekyll-theme-modootoday: chore(docs): update unreleased changelog (37분 전). 6) jekyll-theme-modootoday: chore(docs): refresh CLI last-modified stamps (37분 전). 7) antigravity-lazy-hub: fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66) (13시간 전). 8) marketplace: feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30) (13시간 전).",
   "activity_items": [
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "feat(s1): harden kernel handles/rng, add JobGraph, and scale 100k+ ECS (#27)",
+      "when": "6분 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "fix(pp-assets): bound streaming churn and harden codec allocations (#26)",
+      "when": "11분 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "docs(spec): codify auto-merge, branch pruning, and isolated worktrees (#25)",
+      "when": "18분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix(components): sync colocated subscribe template escaping",
+      "when": "37분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(docs): update unreleased changelog",
+      "when": "37분 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(docs): refresh CLI last-modified stamps",
+      "when": "37분 전"
+    },
     {
       "repo": "antigravity-lazy-hub",
       "url": "https://github.com/modootoday/antigravity-lazy-hub",
       "msg": "fix: resolve junction black hole, multi-MCP/mdc flip-flops, and catalog-index proxied MCPs (v1.1.3) (#66)",
-      "when": "7시간 전"
+      "when": "13시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
       "msg": "feat(spec-authoring): add codex-cli verified badge for spec-first-project-bootstrap (#30)",
-      "when": "7시간 전"
-    },
-    {
-      "repo": ".github",
-      "url": "https://github.com/modootoday/.github",
-      "msg": "ci: support optional runner-label input for private repository-scan callers (#2)",
-      "when": "7시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(examples): sync 14 starter gitlinks for v2.16.0",
-      "when": "7시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-marketplace-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter",
-      "msg": "feat: add static mcp-apps.json manifest for catalog preview",
-      "when": "10시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-docs-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "feat: adopt v2.16 code DX, speculation rules, bot-auth, and deterministic SVG fonts",
-      "when": "10시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 2.16.0",
-      "when": "13시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(docs): refresh last_modified_at and source_revs stamps",
       "when": "13시간 전"
     }
   ],
-  "activity_stamp": "2026-12-30 03:01 KST",
+  "activity_stamp": "2026-12-30 09:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
