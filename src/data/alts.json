@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 03:01 KST. 1) playpilot: docs(sot): sync PPAN v2, native-player CLI, and CI SoT (#84) (2시간 전). 2) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (2시간 전). 3) playpilot: feat(anim): cook and play glTF STEP interpolation (#82) (2시간 전). 4) playpilot: feat(editor): add windowed GPU player and standalone playpilot edit studio (#83) (2시간 전). 5) jekyll-theme-modootoday-docs-starter: feat: adopt v2.18.0 code collapse directive on configuration page (3시간 전). 6) marketplace: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (4시간 전). 7) jekyll-theme-modootoday: docs(spec): archive v2.18.0 Option B plan (4시간 전). 8) jekyll-theme-modootoday: chore(release): 2.18.0 (4시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 09:01 KST. 1) jekyll-theme-modootoday: fix(cli): restore contrast note in SRC SITE help text (1분 전). 2) jekyll-theme-modootoday: chore(docs): refresh timestamps source_revs and changelog (1분 전). 3) jekyll-theme-modootoday: chore(docs): refresh CLI timestamps and changelog (1분 전). 4) playpilot: ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89) (19분 전). 5) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38) (25분 전). 6) playpilot: feat(nav): load dynamic C11 backend plugins (#88) (26분 전). 7) marketplace: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (1시간 전). 8) playpilot: chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87) (1시간 전).",
   "activity_items": [
     {
-      "repo": "playpilot",
-      "url": "https://github.com/modootoday/playpilot",
-      "msg": "docs(sot): sync PPAN v2, native-player CLI, and CI SoT (#84)",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36)",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "playpilot",
-      "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(anim): cook and play glTF STEP interpolation (#82)",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "playpilot",
-      "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(editor): add windowed GPU player and standalone playpilot edit studio (#83)",
-      "when": "2시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday-docs-starter",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday-docs-starter",
-      "msg": "feat: adopt v2.18.0 code collapse directive on configuration page",
-      "when": "3시간 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "fix(marketplace): align design-delivery matrix grader context with prompt (#35)",
-      "when": "4시간 전"
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "fix(cli): restore contrast note in SRC SITE help text",
+      "when": "1분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(spec): archive v2.18.0 Option B plan",
-      "when": "4시간 전"
+      "msg": "chore(docs): refresh timestamps source_revs and changelog",
+      "when": "1분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 2.18.0",
-      "when": "4시간 전"
+      "msg": "chore(docs): refresh CLI timestamps and changelog",
+      "when": "1분 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89)",
+      "when": "19분 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38)",
+      "when": "25분 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "feat(nav): load dynamic C11 backend plugins (#88)",
+      "when": "26분 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87)",
+      "when": "1시간 전"
     }
   ],
-  "activity_stamp": "2026-12-31 03:01 KST",
+  "activity_stamp": "2026-12-31 09:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",

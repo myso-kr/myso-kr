@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 03:01 KST. 1) playpilot: docs(sot): sync PPAN v2, native-player CLI, and CI SoT (#84) (2시간 전). 2) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (2시간 전). 3) playpilot: feat(anim): cook and play glTF STEP interpolation (#82) (2시간 전). 4) playpilot: feat(editor): add windowed GPU player and standalone playpilot edit studio (#83) (2시간 전). 5) jekyll-theme-modootoday-docs-starter: feat: adopt v2.18.0 code collapse directive on configuration page (3시간 전). 6) marketplace: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (4시간 전). 7) jekyll-theme-modootoday: docs(spec): archive v2.18.0 Option B plan (4시간 전). 8) jekyll-theme-modootoday: chore(release): 2.18.0 (4시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 09:01 KST. 1) jekyll-theme-modootoday: fix(cli): restore contrast note in SRC SITE help text (1분 전). 2) jekyll-theme-modootoday: chore(docs): refresh timestamps source_revs and changelog (1분 전). 3) jekyll-theme-modootoday: chore(docs): refresh CLI timestamps and changelog (1분 전). 4) playpilot: ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89) (19분 전). 5) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38) (25분 전). 6) playpilot: feat(nav): load dynamic C11 backend plugins (#88) (26분 전). 7) marketplace: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (1시간 전). 8) playpilot: chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87) (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-31 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-31 09:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: docs(sot): sync PPAN v2, native-player CLI, and CI SoT (#84) (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 3 open plugins (#36) (2시간 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(anim): cook and play glTF STEP interpolation (#82) (2시간 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(editor): add windowed GPU player and standalone playpilot edit studio (#83) (2시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-docs-starter">jekyll-theme-modootoday-docs-starter</a>: feat: adopt v2.18.0 code collapse directive on configuration page (3시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: fix(marketplace): align design-delivery matrix grader context with prompt (#35) (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(spec): archive v2.18.0 Option B plan (4시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.18.0 (4시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(cli): restore contrast note in SRC SITE help text (1분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh timestamps source_revs and changelog (1분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh CLI timestamps and changelog (1분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89) (19분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38) (25분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(nav): load dynamic C11 backend plugins (#88) (26분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (1시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87) (1시간 전)
 
 </details>
 
