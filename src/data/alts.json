@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 09:01 KST. 1) jekyll-theme-modootoday: fix(cli): restore contrast note in SRC SITE help text (1분 전). 2) jekyll-theme-modootoday: chore(docs): refresh timestamps source_revs and changelog (1분 전). 3) jekyll-theme-modootoday: chore(docs): refresh CLI timestamps and changelog (1분 전). 4) playpilot: ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89) (19분 전). 5) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38) (25분 전). 6) playpilot: feat(nav): load dynamic C11 backend plugins (#88) (26분 전). 7) marketplace: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (1시간 전). 8) playpilot: chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87) (1시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 15:01 KST. 1) playpilot: feat(render): batch visible compatible static instances (#100) (14분 전). 2) playpilot: fix(editor): bound overlay scissors to physical attachments (#99) (42분 전). 3) marketplace: feat(marketplace): remediate 9 held Batch 6 skills for codex-cli verification (#43) (57분 전). 4) playpilot: feat(sample): adopt shared analytical geo clipmap terrain (#98) (1시간 전). 5) jekyll-theme-modootoday: chore(starters): bump gitlinks to v2.19.1 (1시간 전). 6) jekyll-theme-modootoday-newsroom-starter: chore(cls): add generated image_dims for article images (1시간 전). 7) jekyll-theme-modootoday-help-center-starter: feat(cls): restore hero banner with generated image_dims (1시간 전). 8) jekyll-theme-modootoday-blog-starter: feat(cls): restore hero banner with generated image_dims (1시간 전).",
   "activity_items": [
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "fix(cli): restore contrast note in SRC SITE help text",
-      "when": "1분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(docs): refresh timestamps source_revs and changelog",
-      "when": "1분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(docs): refresh CLI timestamps and changelog",
-      "when": "1분 전"
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "feat(render): batch visible compatible static instances (#100)",
+      "when": "14분 전"
     },
     {
       "repo": "playpilot",
       "url": "https://github.com/modootoday/playpilot",
-      "msg": "ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89)",
-      "when": "19분 전"
+      "msg": "fix(editor): bound overlay scissors to physical attachments (#99)",
+      "when": "42분 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38)",
-      "when": "25분 전"
+      "msg": "feat(marketplace): remediate 9 held Batch 6 skills for codex-cli verification (#43)",
+      "when": "57분 전"
     },
     {
       "repo": "playpilot",
       "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(nav): load dynamic C11 backend plugins (#88)",
-      "when": "26분 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37)",
+      "msg": "feat(sample): adopt shared analytical geo clipmap terrain (#98)",
       "when": "1시간 전"
     },
     {
-      "repo": "playpilot",
-      "url": "https://github.com/modootoday/playpilot",
-      "msg": "chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87)",
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "chore(starters): bump gitlinks to v2.19.1",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-newsroom-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter",
+      "msg": "chore(cls): add generated image_dims for article images",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-help-center-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter",
+      "msg": "feat(cls): restore hero banner with generated image_dims",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-blog-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-blog-starter",
+      "msg": "feat(cls): restore hero banner with generated image_dims",
       "when": "1시간 전"
     }
   ],
-  "activity_stamp": "2026-12-31 09:01 KST",
+  "activity_stamp": "2026-12-31 15:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",

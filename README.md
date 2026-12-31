@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 09:01 KST. 1) jekyll-theme-modootoday: fix(cli): restore contrast note in SRC SITE help text (1분 전). 2) jekyll-theme-modootoday: chore(docs): refresh timestamps source_revs and changelog (1분 전). 3) jekyll-theme-modootoday: chore(docs): refresh CLI timestamps and changelog (1분 전). 4) playpilot: ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89) (19분 전). 5) marketplace: feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38) (25분 전). 6) playpilot: feat(nav): load dynamic C11 backend plugins (#88) (26분 전). 7) marketplace: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (1시간 전). 8) playpilot: chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87) (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2026-12-31 15:01 KST. 1) playpilot: feat(render): batch visible compatible static instances (#100) (14분 전). 2) playpilot: fix(editor): bound overlay scissors to physical attachments (#99) (42분 전). 3) marketplace: feat(marketplace): remediate 9 held Batch 6 skills for codex-cli verification (#43) (57분 전). 4) playpilot: feat(sample): adopt shared analytical geo clipmap terrain (#98) (1시간 전). 5) jekyll-theme-modootoday: chore(starters): bump gitlinks to v2.19.1 (1시간 전). 6) jekyll-theme-modootoday-newsroom-starter: chore(cls): add generated image_dims for article images (1시간 전). 7) jekyll-theme-modootoday-help-center-starter: feat(cls): restore hero banner with generated image_dims (1시간 전). 8) jekyll-theme-modootoday-blog-starter: feat(cls): restore hero banner with generated image_dims (1시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2026-12-31 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2026-12-31 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: fix(cli): restore contrast note in SRC SITE help text (1분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh timestamps source_revs and changelog (1분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh CLI timestamps and changelog (1분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: ci(release): wire pp-nav C-ABI plugin in 3-OS CI and finalize RC3 docs (#89) (19분 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verified badges for Batch 4 open plugins (#38) (25분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(nav): load dynamic C11 backend plugins (#88) (26분 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate and verify Batch 3 held skills on codex-cli (#37) (1시간 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: chore(release): prepare v0.1.0-rc.3 with pp-nav ABI and pages wasm-opt (#87) (1시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(render): batch visible compatible static instances (#100) (14분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(editor): bound overlay scissors to physical attachments (#99) (42분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): remediate 9 held Batch 6 skills for codex-cli verification (#43) (57분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(sample): adopt shared analytical geo clipmap terrain (#98) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): bump gitlinks to v2.19.1 (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: chore(cls): add generated image_dims for article images (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-help-center-starter">jekyll-theme-modootoday-help-center-starter</a>: feat(cls): restore hero banner with generated image_dims (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-blog-starter">jekyll-theme-modootoday-blog-starter</a>: feat(cls): restore hero banner with generated image_dims (1시간 전)
 
 </details>
 
