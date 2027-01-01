@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 15:01 KST. 1) jekyll-theme-modootoday: chore(starters): update starter gitlinks to v2.22.0 (22분 전). 2) marketplace: feat: add codex-cli verification badges for 6 batch 11 skills (#52) (40분 전). 3) playpilot: feat(world): repair explicit corridor incident faces (#137) (44분 전). 4) jekyll-theme-modootoday: docs(stamps): refresh changelog timestamp (1시간 전). 5) jekyll-theme-modootoday: docs(changelog): wrap v2.22.0 changelog tokens for 360px layout (1시간 전). 6) playpilot: feat(world): audit authored corridor incident slopes (#136) (1시간 전). 7) marketplace: feat: remediate 9 held batch 10 skills for codex-cli verification (#51) (2시간 전). 8) playpilot: feat(world): plan bounded authored terrain centerlines (#135) (2시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 21:01 KST. 1) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for v2.23.0 (31분 전). 2) jekyll-theme-modootoday: chore(release): 2.23.0 (31분 전). 3) playpilot: feat(render): retain independent bounded foliage layers (#140) (47분 전). 4) playpilot: fix(sample): preserve grass coverage across sanctuary boundary (#139) (1시간 전). 5) marketplace: feat: add codex-cli verification badges for 19 batch 12 skills (#54) (1시간 전). 6) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for squashed Option A commit (2시간 전). 7) marketplace: feat: remediate 7 held batch 11 skills for codex-cli verification (#53) (4시간 전). 8) playpilot: fix(render): preserve ground fog across vista transitions (#138) (5시간 전).",
   "activity_items": [
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(starters): update starter gitlinks to v2.22.0",
-      "when": "22분 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: add codex-cli verification badges for 6 batch 11 skills (#52)",
-      "when": "40분 전"
-    },
-    {
-      "repo": "playpilot",
-      "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(world): repair explicit corridor incident faces (#137)",
-      "when": "44분 전"
+      "msg": "docs(stamps): refresh last_modified_at for v2.23.0",
+      "when": "31분 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(stamps): refresh changelog timestamp",
-      "when": "1시간 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(changelog): wrap v2.22.0 changelog tokens for 360px layout",
-      "when": "1시간 전"
+      "msg": "chore(release): 2.23.0",
+      "when": "31분 전"
     },
     {
       "repo": "playpilot",
       "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(world): audit authored corridor incident slopes (#136)",
+      "msg": "feat(render): retain independent bounded foliage layers (#140)",
+      "when": "47분 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "fix(sample): preserve grass coverage across sanctuary boundary (#139)",
       "when": "1시간 전"
     },
     {
       "repo": "marketplace",
       "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: remediate 9 held batch 10 skills for codex-cli verification (#51)",
+      "msg": "feat: add codex-cli verification badges for 19 batch 12 skills (#54)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(stamps): refresh last_modified_at for squashed Option A commit",
       "when": "2시간 전"
+    },
+    {
+      "repo": "marketplace",
+      "url": "https://github.com/modootoday/marketplace",
+      "msg": "feat: remediate 7 held batch 11 skills for codex-cli verification (#53)",
+      "when": "4시간 전"
     },
     {
       "repo": "playpilot",
       "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(world): plan bounded authored terrain centerlines (#135)",
-      "when": "2시간 전"
+      "msg": "fix(render): preserve ground fog across vista transitions (#138)",
+      "when": "5시간 전"
     }
   ],
-  "activity_stamp": "2027-01-01 15:01 KST",
+  "activity_stamp": "2027-01-01 21:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",
