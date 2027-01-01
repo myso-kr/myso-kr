@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 09:01 KST. 1) jekyll-theme-modootoday-marketplace-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 2) jekyll-theme-modootoday-podcast-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 3) jekyll-theme-modootoday-conference-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 4) jekyll-theme-modootoday-course-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 5) jekyll-theme-modootoday-oss-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 6) jekyll-theme-modootoday-company-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 7) jekyll-theme-modootoday-portfolio-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 8) jekyll-theme-modootoday-newsroom-starter: chore(cls): add generated image_dims for article images (19시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 15:01 KST. 1) jekyll-theme-modootoday: chore(starters): update starter gitlinks to v2.22.0 (22분 전). 2) marketplace: feat: add codex-cli verification badges for 6 batch 11 skills (#52) (40분 전). 3) playpilot: feat(world): repair explicit corridor incident faces (#137) (44분 전). 4) jekyll-theme-modootoday: docs(stamps): refresh changelog timestamp (1시간 전). 5) jekyll-theme-modootoday: docs(changelog): wrap v2.22.0 changelog tokens for 360px layout (1시간 전). 6) playpilot: feat(world): audit authored corridor incident slopes (#136) (1시간 전). 7) marketplace: feat: remediate 9 held batch 10 skills for codex-cli verification (#51) (2시간 전). 8) playpilot: feat(world): plan bounded authored terrain centerlines (#135) (2시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2027-01-01 09:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2027-01-01 15:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-company-starter">jekyll-theme-modootoday-company-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-portfolio-starter">jekyll-theme-modootoday-portfolio-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: chore(cls): add generated image_dims for article images (19시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(starters): update starter gitlinks to v2.22.0 (22분 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat: add codex-cli verification badges for 6 batch 11 skills (#52) (40분 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(world): repair explicit corridor incident faces (#137) (44분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(stamps): refresh changelog timestamp (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(changelog): wrap v2.22.0 changelog tokens for 360px layout (1시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(world): audit authored corridor incident slopes (#136) (1시간 전)
+- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat: remediate 9 held batch 10 skills for codex-cli verification (#51) (2시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(world): plan bounded authored terrain centerlines (#135) (2시간 전)
 
 </details>
 
