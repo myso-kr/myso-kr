@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 03:01 KST. 1) playpilot: feat(anim): align planted ankles to surface normals (#120) (28분 전). 2) playpilot: feat(anim): add rig-bound masked clip overrides (#119) (1시간 전). 3) marketplace: feat: remediate 7 held batch 8 skills for codex-cli verification (#47) (1시간 전). 4) playpilot: fix(physics): qualify grounded at terminal contact (#118) (1시간 전). 5) jekyll-theme-modootoday: chore(spec): archive v2.21.0 plan (1시간 전). 6) jekyll-theme-modootoday: chore(release): 2.21.0 (1시간 전). 7) jekyll-theme-modootoday: chore(docs): refresh release doc timestamps (1시간 전). 8) marketplace: feat(marketplace): backfill codex-cli verification for Batch 8 (#46) (7시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 09:01 KST. 1) jekyll-theme-modootoday-marketplace-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 2) jekyll-theme-modootoday-podcast-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 3) jekyll-theme-modootoday-conference-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 4) jekyll-theme-modootoday-course-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 5) jekyll-theme-modootoday-oss-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 6) jekyll-theme-modootoday-company-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 7) jekyll-theme-modootoday-portfolio-starter: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전). 8) jekyll-theme-modootoday-newsroom-starter: chore(cls): add generated image_dims for article images (19시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2027-01-01 03:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2027-01-01 09:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(anim): align planted ankles to surface normals (#120) (28분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(anim): add rig-bound masked clip overrides (#119) (1시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat: remediate 7 held batch 8 skills for codex-cli verification (#47) (1시간 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(physics): qualify grounded at terminal contact (#118) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(spec): archive v2.21.0 plan (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.21.0 (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(docs): refresh release doc timestamps (1시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat(marketplace): backfill codex-cli verification for Batch 8 (#46) (7시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-marketplace-starter">jekyll-theme-modootoday-marketplace-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-course-starter">jekyll-theme-modootoday-course-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-oss-starter">jekyll-theme-modootoday-oss-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-company-starter">jekyll-theme-modootoday-company-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-portfolio-starter">jekyll-theme-modootoday-portfolio-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (15시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-newsroom-starter">jekyll-theme-modootoday-newsroom-starter</a>: chore(cls): add generated image_dims for article images (19시간 전)
 
 </details>
 
