@@ -1,56 +1,56 @@
 {
-  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 21:01 KST. 1) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for v2.23.0 (31분 전). 2) jekyll-theme-modootoday: chore(release): 2.23.0 (31분 전). 3) playpilot: feat(render): retain independent bounded foliage layers (#140) (47분 전). 4) playpilot: fix(sample): preserve grass coverage across sanctuary boundary (#139) (1시간 전). 5) marketplace: feat: add codex-cli verification badges for 19 batch 12 skills (#54) (1시간 전). 6) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for squashed Option A commit (2시간 전). 7) marketplace: feat: remediate 7 held batch 11 skills for codex-cli verification (#53) (4시간 전). 8) playpilot: fix(render): preserve ground fog across vista transitions (#138) (5시간 전).",
+  "activity": "최근 활동 – 공개 저장소 커밋 · 기준 2027-01-02 03:01 KST. 1) playpilot: docs(governance): define AAA development organization (#145) (6분 전). 2) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for v2.23.1 (1시간 전). 3) jekyll-theme-modootoday: chore(release): 2.23.1 (1시간 전). 4) playpilot: feat(sample): add bounded biome forest stand population (#144) (1시간 전). 5) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at and source_revs (2시간 전). 6) playpilot: feat(render): add biome ground surface profiles (#143) (2시간 전). 7) jekyll-theme-modootoday-podcast-starter: chore(assets): update _data/image_dims.yml for zero-CLS (1일 전). 8) jekyll-theme-modootoday-conference-starter: chore(assets): update _data/image_dims.yml for zero-CLS (1일 전).",
   "activity_items": [
     {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(stamps): refresh last_modified_at for v2.23.0",
-      "when": "31분 전"
-    },
-    {
-      "repo": "jekyll-theme-modootoday",
-      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "chore(release): 2.23.0",
-      "when": "31분 전"
-    },
-    {
       "repo": "playpilot",
       "url": "https://github.com/modootoday/playpilot",
-      "msg": "feat(render): retain independent bounded foliage layers (#140)",
-      "when": "47분 전"
+      "msg": "docs(governance): define AAA development organization (#145)",
+      "when": "6분 전"
     },
     {
-      "repo": "playpilot",
-      "url": "https://github.com/modootoday/playpilot",
-      "msg": "fix(sample): preserve grass coverage across sanctuary boundary (#139)",
-      "when": "1시간 전"
-    },
-    {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: add codex-cli verification badges for 19 batch 12 skills (#54)",
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(stamps): refresh last_modified_at for v2.23.1",
       "when": "1시간 전"
     },
     {
       "repo": "jekyll-theme-modootoday",
       "url": "https://github.com/modootoday/jekyll-theme-modootoday",
-      "msg": "docs(stamps): refresh last_modified_at for squashed Option A commit",
+      "msg": "chore(release): 2.23.1",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "playpilot",
+      "url": "https://github.com/modootoday/playpilot",
+      "msg": "feat(sample): add bounded biome forest stand population (#144)",
+      "when": "1시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday",
+      "msg": "docs(stamps): refresh last_modified_at and source_revs",
       "when": "2시간 전"
     },
     {
-      "repo": "marketplace",
-      "url": "https://github.com/modootoday/marketplace",
-      "msg": "feat: remediate 7 held batch 11 skills for codex-cli verification (#53)",
-      "when": "4시간 전"
-    },
-    {
       "repo": "playpilot",
       "url": "https://github.com/modootoday/playpilot",
-      "msg": "fix(render): preserve ground fog across vista transitions (#138)",
-      "when": "5시간 전"
+      "msg": "feat(render): add biome ground surface profiles (#143)",
+      "when": "2시간 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-podcast-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter",
+      "msg": "chore(assets): update _data/image_dims.yml for zero-CLS",
+      "when": "1일 전"
+    },
+    {
+      "repo": "jekyll-theme-modootoday-conference-starter",
+      "url": "https://github.com/modootoday/jekyll-theme-modootoday-conference-starter",
+      "msg": "chore(assets): update _data/image_dims.yml for zero-CLS",
+      "when": "1일 전"
     }
   ],
-  "activity_stamp": "2027-01-01 21:01 KST",
+  "activity_stamp": "2027-01-02 03:01 KST",
   "contact-blog": "블로그: 준비 중 (블로그)",
   "contact-crates": "crates.io 크레이트: myso-kr (crates.io 프로필)",
   "contact-github": "GitHub: @myso-kr · @modootoday (GitHub 프로필)",

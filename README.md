@@ -41,18 +41,18 @@
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-dark.svg"><img alt="03 최근 활동 – 모두의오늘 공개 저장소에 남긴 커밋" src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/sec-activity-light.svg" width="100%"></picture></h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2027-01-01 21:01 KST. 1) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for v2.23.0 (31분 전). 2) jekyll-theme-modootoday: chore(release): 2.23.0 (31분 전). 3) playpilot: feat(render): retain independent bounded foliage layers (#140) (47분 전). 4) playpilot: fix(sample): preserve grass coverage across sanctuary boundary (#139) (1시간 전). 5) marketplace: feat: add codex-cli verification badges for 19 batch 12 skills (#54) (1시간 전). 6) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for squashed Option A commit (2시간 전). 7) marketplace: feat: remediate 7 held batch 11 skills for codex-cli verification (#53) (4시간 전). 8) playpilot: fix(render): preserve ground fog across vista transitions (#138) (5시간 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-dark.svg"><img alt="최근 활동 – 공개 저장소 커밋 · 기준 2027-01-02 03:01 KST. 1) playpilot: docs(governance): define AAA development organization (#145) (6분 전). 2) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at for v2.23.1 (1시간 전). 3) jekyll-theme-modootoday: chore(release): 2.23.1 (1시간 전). 4) playpilot: feat(sample): add bounded biome forest stand population (#144) (1시간 전). 5) jekyll-theme-modootoday: docs(stamps): refresh last_modified_at and source_revs (2시간 전). 6) playpilot: feat(render): add biome ground surface profiles (#143) (2시간 전). 7) jekyll-theme-modootoday-podcast-starter: chore(assets): update _data/image_dims.yml for zero-CLS (1일 전). 8) jekyll-theme-modootoday-conference-starter: chore(assets): update _data/image_dims.yml for zero-CLS (1일 전)." src="https://raw.githubusercontent.com/myso-kr/myso-kr/main/assets/activity-light.svg" width="100%"></picture>
 
-<details><summary>최근 활동을 글로 보기 (2027-01-01 21:01 KST 기준)</summary>
+<details><summary>최근 활동을 글로 보기 (2027-01-02 03:01 KST 기준)</summary>
 
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(stamps): refresh last_modified_at for v2.23.0 (31분 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.23.0 (31분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(render): retain independent bounded foliage layers (#140) (47분 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(sample): preserve grass coverage across sanctuary boundary (#139) (1시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat: add codex-cli verification badges for 19 batch 12 skills (#54) (1시간 전)
-- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(stamps): refresh last_modified_at for squashed Option A commit (2시간 전)
-- <a href="https://github.com/modootoday/marketplace">marketplace</a>: feat: remediate 7 held batch 11 skills for codex-cli verification (#53) (4시간 전)
-- <a href="https://github.com/modootoday/playpilot">playpilot</a>: fix(render): preserve ground fog across vista transitions (#138) (5시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: docs(governance): define AAA development organization (#145) (6분 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(stamps): refresh last_modified_at for v2.23.1 (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: chore(release): 2.23.1 (1시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(sample): add bounded biome forest stand population (#144) (1시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday">jekyll-theme-modootoday</a>: docs(stamps): refresh last_modified_at and source_revs (2시간 전)
+- <a href="https://github.com/modootoday/playpilot">playpilot</a>: feat(render): add biome ground surface profiles (#143) (2시간 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter">jekyll-theme-modootoday-podcast-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (1일 전)
+- <a href="https://github.com/modootoday/jekyll-theme-modootoday-conference-starter">jekyll-theme-modootoday-conference-starter</a>: chore(assets): update _data/image_dims.yml for zero-CLS (1일 전)
 
 </details>
 
